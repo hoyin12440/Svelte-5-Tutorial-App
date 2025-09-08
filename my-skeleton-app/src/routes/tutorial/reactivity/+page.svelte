@@ -30,6 +30,8 @@
 
 </script>
 
+<div class="flex flex-col gap-4  justify-center items-center p-4">
+
 <h1>Reactivity in Svelte</h1>
 
 <button class="btn preset-filled-primary-500" onclick={increment}>
@@ -48,6 +50,8 @@
 <button class="btn preset-filled-tertiary-500" onclick={() => interval *= 2}>slow down</button>
 
 <p>elapsed: {elapsed}</p>
+
+</div>
 
 
 
