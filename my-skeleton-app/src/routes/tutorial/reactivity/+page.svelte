@@ -1,4 +1,5 @@
 <script lang="ts">
+    import Counter from '$lib/components/Counter.svelte';
     let count = $state(0)
     let numbers = $state([1, 2, 3, 4])
     let total = $derived(numbers.reduce((acc, n) => acc + n))
@@ -15,10 +16,6 @@
         }
     })
 
-    function increment() {
-        count += 1
-    }
-
     function addNumber() {
         numbers.push(numbers.length + 1)
     }
@@ -34,9 +31,12 @@
 
 <h1>Reactivity in Svelte</h1>
 
-<button class="btn preset-filled-primary-500" onclick={increment}>
-    Clicked {count} {count === 1 ? 'time' : 'times'}
-</button>
+<div class="flex gap-2">
+    <Counter />
+    <Counter />
+    <Counter />
+    <Counter />
+</div>
 
 <button class="btn preset-filled-secondary-500" onclick={addNumber}>
     Add a number
