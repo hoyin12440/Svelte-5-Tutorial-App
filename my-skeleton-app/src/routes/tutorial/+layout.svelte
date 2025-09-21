@@ -2,7 +2,7 @@
 	let { children } = $props();
 </script>
 
-<nav class="flex gap-4 text-2xl py-2 ">
+<nav class="flex gap-4 py-4 justify-center">
     <a href="/">Home</a>
     <a href="/tutorial">Tutorial Home</a>
     <a href="/tutorial/reactivity">Reactivity</a>
@@ -11,3 +11,5 @@
 </nav>
 
 {@render children?.()}
+
+
