@@ -1,12 +1,21 @@
-<nav class="flex gap-4 py-4 justify-center">
-    <a href="/">Home</a>
-    <a href="/tutorial">Tutorial Home</a>
-    <a href="/tutorial/reactivity">Reactivity</a>
-    <a href="/tutorial/props">Props</a>
-    <a href="/tutorial/logic">Logic</a>
-</nav>
-
-<div class="flex flex-col items-center">
-<h1 class="text-3xl">Welcome to SvelteKit!!</h1>
-<p>Visit <a href="https://svelte.dev/docs/kit">svelte.dev/docs/kit</a> to read the documentation</p>
+<div class="min-h-screen flex flex-col">
+    <nav class="h-16 flex justify-center items-center gap-4">
+      <a href="/" class="hover:scale-110 transition-transform">Home</a>
+      <a href="/tutorial" class="hover:scale-110 transition-transform">Tutorial Home</a>
+      <a href="/tutorial/reactivity" class="hover:scale-110 transition-transform">Reactivity</a>
+      <a href="/tutorial/props" class="hover:scale-110 transition-transform">Props</a>
+      <a href="/tutorial/logic" class="hover:scale-110 transition-transform">Logic</a>
+    </nav>
+  
+    <main class="flex-1 grid place-items-center">
+      <div class="text-center space-y-3 hover:scale-110 transition-transform">
+        <h1 class="text-3xl font-bold">Welcome to SvelteKit!</h1>
+        <p>
+          Visit <a class="underline" href="https://svelte.dev/docs/kit">svelte.dev/docs/kit</a>
+          to read the documentation
+        </p>
+      </div>
+    </main>
 </div>
+
+  

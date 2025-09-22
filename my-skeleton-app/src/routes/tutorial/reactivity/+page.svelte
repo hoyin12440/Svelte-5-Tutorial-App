@@ -1,5 +1,5 @@
 <script lang="ts">
-    import Counter from '$lib/components/Counter.svelte';
+    import Counter from '$lib/components/CodeBlock/Counter.svelte';
     let count = $state(0)
     let numbers = $state([1, 2, 3, 4])
     let total = $derived(numbers.reduce((acc, n) => acc + n))
@@ -38,16 +38,15 @@
     <Counter />
 </div>
 
-<button class="btn preset-filled-secondary-500" onclick={addNumber}>
+<button class="btn preset-filled-tertiary-500 rounded-xs" onclick={addNumber}>
     Add a number
 </button>
 
 <p>{numbers.join(' + ')} = {total}</p>
 
-<div class="bg-amber-100 w-96 h-96" {onpointermove}>The pointer is at {Math.round(m.x)} x {Math.round(m.y)}</div>
-
-<button class="btn preset-filled-tertiary-500" onclick={() => interval /= 2}>speed up</button>
-<button class="btn preset-filled-tertiary-500" onclick={() => interval *= 2}>slow down</button>
+<div class="border rounded-md w-96 h-96 text-center" {onpointermove}><p class="mt-2">The pointer is at {Math.round(m.x)} x {Math.round(m.y)}</p></div>
+<button class="btn preset-filled-tertiary-500 rounded-xs" onclick={() => interval /= 2}>speed up</button>
+<button class="btn preset-filled-tertiary-500 rounded-xs" onclick={() => interval *= 2}>slow down</button>
 
 <p>elapsed: {elapsed}</p>
 

@@ -1,6 +1,6 @@
 <script lang="ts">
 
-    import Child from '$lib/components/Child.svelte'
+    import Child from '$lib/components/CodeBlock/Child.svelte'
     import CodeBlock from '$lib/components/CodeBlock/CodeBlock.svelte';
 
     let name = "Svelte"

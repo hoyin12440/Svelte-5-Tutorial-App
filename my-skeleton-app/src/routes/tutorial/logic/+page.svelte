@@ -1,5 +1,5 @@
 <script lang="ts">
-    import Counter from '$lib/components/Counter.svelte';
+    import Counter from '$lib/components/CodeBlock/Counter.svelte';
     import { counter } from '$lib/global/globalCount.svelte';
     import { faker } from '@faker-js/faker';
     import { Switch } from '@skeletonlabs/skeleton-svelte';
@@ -19,7 +19,7 @@
 
 <div class="flex flex-col items-center w-3/4 mx-auto card preset-filled-surface-100-900 p-4 text-center gap-4">
 
-    <h1 class="text-3xl font-bold underline">Logic Tutorials Coming Soon!</h1>
+    <h1 class="text-3xl">Logic Tutorials Coming Soon!</h1>
 
     <div class="w-64">
         <Counter />

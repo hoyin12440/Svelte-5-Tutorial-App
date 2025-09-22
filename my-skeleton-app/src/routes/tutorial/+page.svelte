@@ -1,5 +1,5 @@
 <script lang="ts">
-    import Bigintro from '$lib/components/Bigintro.svelte';
+    import Bigintro from '$lib/components/CodeBlock/Bigintro.svelte';
     let src= "ghost.png";
     let contentMessage = `This is the tutorial <strong>page content.</strong> It can include HTML tags.`;
 </script>
