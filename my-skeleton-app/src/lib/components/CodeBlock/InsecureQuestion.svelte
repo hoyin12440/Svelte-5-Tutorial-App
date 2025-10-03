@@ -30,7 +30,7 @@ let questions = [
 
 </script>
 
-<div class="card m-4 p-4 w-2/3 mx-auto bg-amber-100">
+<div class="card m-4 p-4 w-2/3 mx-auto bg-amber-100 text-black">
     <h2>Insecure Question Component</h2>
     <form class="form" onsubmit="{handleSubmit}">
         
