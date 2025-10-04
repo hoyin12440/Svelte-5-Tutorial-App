@@ -5,6 +5,8 @@
       <a href="/tutorial/reactivity" class="hover:scale-110 transition-transform">Reactivity</a>
       <a href="/tutorial/props" class="hover:scale-110 transition-transform">Props</a>
       <a href="/tutorial/logic" class="hover:scale-110 transition-transform">Logic</a>
+      <a href="/tutorial/events" class="hover:scale-110 transition-transform">Events</a>
+      <a href="/tutorial/bindings" class="hover:scale-110 transition-transform">Bindings</a>
     </nav>
   
     <main class="flex-1 grid place-items-center">
