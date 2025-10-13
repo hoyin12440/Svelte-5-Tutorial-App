@@ -6,7 +6,7 @@ A modern **SvelteKit** tutorial application showcasing Svelte 5's latest feature
 [![Styled with Tailwind CSS](https://img.shields.io/badge/Styled%20with-Tailwind%20CSS-38B2AC?style=flat&logo=tailwind-css)](https://tailwindcss.com/)
 [![Deployed on Vercel](https://img.shields.io/badge/Deployed%20on-Vercel-000000?style=flat&logo=vercel)](https://vercel.com/)
 
-See the live demo: [https://dwdd-3770-hoyin-git-main-hoyins-projects.vercel.app/](https://dwdd-3770-hoyin.vercel.app/)
+See the live demo: https://dwdd-3770-hoyin.vercel.app/
 
 ---
 
