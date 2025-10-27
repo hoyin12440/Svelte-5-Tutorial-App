@@ -11,6 +11,7 @@
     <a href="/tutorial/events" class="hover:scale-110 transition-transform">Events</a>
     <a href="/tutorial/bindings" class="hover:scale-110 transition-transform">Bindings</a>
     <a href="/tutorial/classes-styles" class="hover:scale-110 transition-transform">Classes & Styles</a>
+    <a href="/tutorial/motion" class="hover:scale-110 transition-transform">Motion</a>
 </nav>
 
 {@render children?.()}
