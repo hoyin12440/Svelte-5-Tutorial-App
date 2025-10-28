@@ -1,4 +1,4 @@
-Collecting workspace information# 🎨 My Skeleton App
+# 🎨 My Skeleton App
 
 A modern **SvelteKit** tutorial application showcasing Svelte 5's latest features with beautiful UI components powered by Skeleton UI and TailwindCSS.
 
@@ -12,13 +12,14 @@ See the live demo: https://dwdd-3770-hoyin.vercel.app/
 
 ## 📚 Table of Contents
 
-- Features
-- Project Structure
-- Getting Started
-- Tutorial Pages
-- Components
-- Configuration
-- Tech Stack
+- [Features](#-features)
+- [Project Structure](#-project-structure)
+- [Getting Started](#-getting-started)
+- [Tutorial Pages](#-tutorial-pages)
+- [Components](#-components)
+- [Configuration](#️-configuration)
+- [Tech Stack](#️-tech-stack)
+- [Key Learning Points](#-key-learning-points)
 
 ---
 
@@ -32,6 +33,8 @@ See the live demo: https://dwdd-3770-hoyin.vercel.app/
 | 📖 **Interactive Tutorials** | Step-by-step guides for learning Svelte concepts |
 | 🎭 **Syntax Highlighting** | Code blocks with Shiki for beautiful code display |
 | 🚀 **Vercel Ready** | Pre-configured for seamless deployment |
+| 🎬 **Motion & Animations** | Svelte transitions, animations, and motion effects |
+| 💅 **Dynamic Styling** | Class and style bindings with reactive updates |
 
 ---
 
@@ -48,6 +51,14 @@ my-skeleton-app/
 │   │   ├── global/          # Global state management
 │   │   └── utils/           # Utility functions
 │   └── routes/              # SvelteKit pages and layouts
+│       └── tutorial/
+│           ├── reactivity/
+│           ├── props/
+│           ├── logic/
+│           ├── events/
+│           ├── bindings/
+│           ├── classes-styles/  # NEW: Dynamic classes & styles
+│           └── motion/          # NEW: Transitions & animations
 ├── static/                  # Static assets
 └── Configuration files
 ```
@@ -106,6 +117,8 @@ The app includes comprehensive tutorials covering Svelte 5 fundamentals:
 | 🔀 **Logic** | `/tutorial/logic` | `{#if}`, `{#each}`, `{#await}` blocks |
 | 🖱️ **Events** | `/tutorial/events` | Event handling and delegation |
 | 🔗 **Bindings** | `/tutorial/bindings` | Two-way data binding with `bind:` |
+| 💅 **Classes & Styles** | `/tutorial/classes-styles` | Dynamic class and style bindings |
+| 🎬 **Motion** | `/tutorial/motion` | Transitions, animations, and motion |
 
 ### Tutorial Layout
 
@@ -228,7 +241,39 @@ This project demonstrates:
 3. **✅ Control Flow** - Conditional rendering and loops in `logic`
 4. **✅ Event Handling** - Mouse, keyboard, and custom events in `events`
 5. **✅ Two-Way Bindings** - Form inputs and bindings in `bindings`
-6. **✅ Global State** - Shared reactive state via `globalCount.svelte.ts`
+6. **✅ Dynamic Styling** - Class and style bindings in `classes-styles`
+   - `class:` directive for conditional classes
+   - Dynamic style attributes
+   - Reactive CSS properties
+7. **✅ Motion & Animations** - Transitions and animations in `motion`
+   - Svelte transitions (`fade`, `fly`, `slide`, etc.)
+   - Custom transitions
+   - Animation lifecycle
+   - Motion parameters and easing
+8. **✅ Global State** - Shared reactive state via `globalCount.svelte.ts`
+
+---
+
+## 🎨 New Features
+
+### Classes & Styles Tutorial (`/tutorial/classes-styles`)
+
+Learn how to dynamically control component styling:
+
+- **Conditional Classes**: Use `class:active={isActive}` syntax
+- **Dynamic Styles**: Bind inline styles reactively
+- **CSS Variables**: Control CSS custom properties with Svelte
+- **Computed Classes**: Generate class names based on state
+
+### Motion Tutorial (`/tutorial/motion`)
+
+Explore Svelte's built-in animation capabilities:
+
+- **Transitions**: Smooth enter/exit animations (`in:`, `out:`, `transition:`)
+- **Built-in Effects**: `fade`, `fly`, `slide`, `scale`, `blur`
+- **Custom Transitions**: Create your own animation functions
+- **Animation Parameters**: Control duration, delay, and easing
+- **Deferred Transitions**: Coordinate animations across components
 
 ---
 
