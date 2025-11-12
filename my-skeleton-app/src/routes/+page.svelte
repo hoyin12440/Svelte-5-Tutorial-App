@@ -12,6 +12,10 @@
     </nav>
   
     <main class="flex-1 grid place-items-center">
+
+      <a href="/api/auth/login">Sign in</a>
+      <a href="/api/auth/register">Sign up</a>
+
       <div class="text-center space-y-3 hover:scale-110 transition-transform">
         <h1 class="text-3xl font-bold">Welcome to SvelteKit!</h1>
         <p>
