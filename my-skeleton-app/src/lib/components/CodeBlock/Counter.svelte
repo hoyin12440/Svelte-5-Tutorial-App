@@ -1,6 +1,6 @@
 <script lang="ts">
 
-import { counter } from "$lib/global/globalCount.svelte";
+import { counter } from '$lib/global/globalState.svelte';
 
 </script>
 

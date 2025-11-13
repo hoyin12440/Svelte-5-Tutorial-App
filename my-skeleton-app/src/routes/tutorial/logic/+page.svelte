@@ -1,13 +1,13 @@
 <script lang="ts">
     import Counter from '$lib/components/CodeBlock/Counter.svelte';
-    import { counter } from '$lib/global/globalCount.svelte';
+    import { counter } from '$lib/global/globalState.svelte';
     import { faker } from '@faker-js/faker';
     import { Switch } from '@skeletonlabs/skeleton-svelte';
     import { getRandomNumber } from '$lib/utils/delayFunction';
     import { ProgressRing } from '@skeletonlabs/skeleton-svelte';
 
     let visibleState = $state(false);
-    let promise = getRandomNumber();
+    let promise = getRandomNumber(1, 100);
 
     const twentyFiveAvatars = [...Array(25)].map(() => {
         const fullName = faker.person.fullName()
