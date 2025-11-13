@@ -7,7 +7,7 @@ export const authState = $state<{
     user: any,
     isAuthenticated: boolean
 }>({
-    user: null,
+    user: null as unknown,
     isAuthenticated: false
 })
 
