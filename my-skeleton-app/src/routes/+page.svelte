@@ -1,34 +1,11 @@
 <script lang="ts">
 	import Counter from '$lib/components/CodeBlock/Counter.svelte';
 	import Bigintro from '$lib/components/CodeBlock/Bigintro.svelte';
+
 </script>
 
 <!-- Hero Section with Gradient Background -->
 <div class="min-h-screen bg-gradient-to-br from-primary-50 via-secondary-50 to-tertiary-50">
-	<!-- Navigation -->
-	<nav class="backdrop-blur-sm bg-surface-50/80 border-b border-surface-300/20 sticky top-0 z-40">
-		<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-			<div class="flex h-16 items-center justify-between">
-				<div class="flex items-center">
-					<h2 class="text-xl font-bold text-primary-600">🎨 Svelte 5 Tutorial</h2>
-				</div>
-				
-				<!-- Desktop Navigation -->
-				<div class="hidden md:flex space-x-6">
-					<a href="/" class="nav-link text-primary-700 font-medium">Home</a>
-					<a href="/tutorial" class="nav-link">Tutorial</a>
-					<a href="/tutorial/reactivity" class="nav-link">Reactivity</a>
-					<a href="/tutorial/props" class="nav-link">Props</a>
-					<a href="/tutorial/logic" class="nav-link">Logic</a>
-					<a href="/tutorial/events" class="nav-link">Events</a>
-					<a href="/tutorial/bindings" class="nav-link">Bindings</a>
-					<a href="/tutorial/classes-styles" class="nav-link">Classes & Styles</a>
-					<a href="/tutorial/motion" class="nav-link">Motion</a>
-				</div>
-			</div>
-		</div>
-	</nav>
-
 	<!-- Hero Section -->
 	<main class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
 		<div class="pt-16 pb-20 text-center">
@@ -190,7 +167,7 @@
 		<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8">
 			<div class="text-center">
 				<p class="text-surface-600 mb-2">
-					Built with love using Svelte 5 & SvelteKit
+					Built with ❤️ using Svelte 5 & SvelteKit
 				</p>
 				<p class="text-sm text-surface-500">
 					Visit <a href="https://svelte.dev/docs/kit" class="underline hover:text-primary-600 transition-colors">svelte.dev/docs/kit</a> 
@@ -202,20 +179,6 @@
 </div>
 
 <style>
-	.nav-link {
-		padding: 0.5rem 0.75rem;
-		border-radius: 0.375rem;
-		font-size: 0.875rem;
-		font-weight: 500;
-		color: rgb(75 85 99);
-		transition: all 0.2s;
-	}
-	
-	.nav-link:hover {
-		color: rgb(79 70 229);
-		background-color: rgb(238 242 255);
-	}
-	
 	.tutorial-card {
 		display: block;
 		padding: 1.5rem;

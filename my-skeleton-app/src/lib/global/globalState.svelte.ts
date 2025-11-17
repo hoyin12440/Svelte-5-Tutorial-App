@@ -3,15 +3,20 @@ export const counter = $state(
      }
 )
 
-export const authState = $state<{
-    user: any,
-    isAuthenticated: boolean
-}>({
-    user: null as unknown,
+interface User {
+    given_name?: string | null
+    family_name?: string | null
+    email?: string | null
+    picture?: string | null
+    id?: string | null
+}
+
+export const authState = $state({
+    user: null as User | null,
     isAuthenticated: false
 })
 
-export function setAuthState(user: any, isAuthenticated: boolean) {
+export function setAuthState(user: User | null, isAuthenticated: boolean) {
     authState.user = user
     authState.isAuthenticated = isAuthenticated
 }
