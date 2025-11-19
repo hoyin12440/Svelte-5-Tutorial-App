@@ -27,7 +27,7 @@ function honk() {
     
 
         <p class="m-2">Step value: {stepValue}</p>
-        <Stepper twClass="m-2 bg-gray-200 text-black" increment={() => (stepValue += 1)} decrement={() => (stepValue -= 1)}/>
+        <Stepper twClass="m-2 preset-filled-primary-50-950" increment={() => (stepValue += 1)} decrement={() => (stepValue -= 1)}/>
 
         <BigGreenButton onclick={honk}/>
     </div>

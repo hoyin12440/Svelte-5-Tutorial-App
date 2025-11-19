@@ -30,8 +30,8 @@ let questions = [
 
 </script>
 
-<div class="card m-4 p-4 w-2/3 mx-auto bg-amber-100 text-black">
-    <h2>Insecure Question Component</h2>
+<div class="card m-4 p-4 w-2/3 mx-auto preset-filled-primary-50-950">
+    <h2 class="text-2xl font-bold mb-4">Insecure Question Component</h2>
     <form class="form" onsubmit="{handleSubmit}">
         
         <label class="-label">

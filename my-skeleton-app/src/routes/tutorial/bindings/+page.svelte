@@ -25,7 +25,7 @@ let flavors =  $state([] as string[])
 
 <InsecureQuestion />
 
-<div class="card m-4 p-4 w-2/3 mx-auto bg-green-100 text-black">
+<div class="card m-4 p-4 w-2/3 mx-auto preset-filled-primary-50-950">
     <h2>Ice Cream Selection</h2>
     <form>
 

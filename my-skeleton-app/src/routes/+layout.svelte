@@ -58,6 +58,7 @@
             <a href="/tutorial/bindings" class="nav-link-modern">Bindings</a>
             <a href="/tutorial/classes-styles" class="nav-link-modern">Styles</a>
             <a href="/tutorial/motion" class="nav-link-modern">Motion</a>
+            <a href="/tutorial/pokemon" class="nav-link-modern">Pokédex</a>
         </div>
 
         <!-- Auth UI -->

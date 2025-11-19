@@ -14,8 +14,7 @@ let cardColor = $state('#fef3c7')
         <p class="text-sm">Toggle conditional classes</p>
         <button 
             class="relative text-9xl h-80 w-[15rem] border-2 rounded-2xl transition-transform duration-700 [transform-style:preserve-3d]"
-            class:bg-amber-300={flipped}
-            class:text-blue-300={flipped}
+            class:preset-filled-primary-50-950={flipped}
             class:[transform:rotateY(180deg)]={flipped}
             onclick={() => flipped = !flipped}>
             <div class="front absolute inset-0 [backface-visibility:hidden]">

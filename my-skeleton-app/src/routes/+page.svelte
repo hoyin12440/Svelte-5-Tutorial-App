@@ -130,6 +130,13 @@
 						<h3 class="text-xl font-bold mb-2">Motion</h3>
 						<p class="text-surface-600 text-sm">Transitions, animations, and effects</p>
 					</a>
+
+					<!-- Pokemon Card -->
+					<a href="/tutorial/pokemon" class="tutorial-card group">
+						<div class="text-3xl mb-4">🎮</div>
+						<h3 class="text-xl font-bold mb-2">Pokédex</h3>
+						<p class="text-surface-600 text-sm">API fetching, client-side rendering, and data handling</p>
+					</a>
 				</div>
 			</div>
 		</div>
