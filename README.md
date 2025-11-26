@@ -40,10 +40,47 @@ A comprehensive **SvelteKit** tutorial application showcasing Svelte 5's latest 
 | 🔐 **Authentication** | Complete auth system with Kinde Auth integration |
 | 📱 **Responsive Design** | Mobile-first approach with modern glass morphism UI |
 | ⚡ **Interactive Landing** | Beautiful hero section with live demos and gradient backgrounds |
+| 🎮 **Master/Detail Routes** | Pokemon list with detailed view (25+ items, 9+ data points) |
+| 🌐 **API Integration** | Real-world API fetching with PokeAPI |
+| 📊 **Data Visualization** | Animated progress bars for Pokemon stats |
 
 ---
 
-## 🎨 Landing Page
+## � Pokemon Master/Detail
+
+A complete implementation of the Master/Detail pattern using the PokeAPI, demonstrating real-world SvelteKit features.
+
+### 🎯 **Master Page** (`/tutorial/pokemon`)
+- **25 Random Pokemon** - Fetches random Pokemon from the API
+- **Grid Layout** - Responsive button-based design
+- **Loading States** - Animated loading indicators
+- **Click Navigation** - Each Pokemon button links to its detail page
+
+### 📋 **Detail Page** (`/tutorial/pokemon/[name]`)
+
+Displays comprehensive Pokemon information with **9+ data points**:
+
+1. **🖼️ Official Artwork** - High-quality Pokemon image
+2. **🔢 Pokédex Number** - Formatted with leading zeros (#001)
+3. **📏 Height** - In meters
+4. **⚖️ Weight** - In kilograms
+5. **⭐ Base Experience** - Experience points for leveling
+6. **🎨 Types** - All Pokemon types with color-coded badges
+7. **💪 Abilities** - Regular and hidden abilities with indicators
+8. **📊 Base Stats** - 6 stats (HP, Attack, Defense, Sp. Atk, Sp. Def, Speed)
+9. **📈 Progress Bars** - Visual representation of stat values (0-255 scale)
+
+### 🔧 **Technical Features**
+- **Client-Side Fetching** - Uses `onMount()` to fetch data in the browser
+- **Error Handling** - Graceful error states for failed API calls or missing Pokemon
+- **Dynamic Routes** - SvelteKit's `[name]` parameter syntax
+- **Loading States** - Smooth loading animations with emoji indicators
+- **Responsive Design** - Works perfectly on all devices
+- **Type Safety** - TypeScript types for API responses
+
+---
+
+## �🎨 Landing Page
 
 The redesigned landing page features:
 
@@ -104,7 +141,12 @@ DWDD3770/
     │           ├── events/            # Events tutorial
     │           ├── bindings/          # Bindings tutorial
     │           ├── classes-styles/    # Dynamic styling tutorial
-    │           └── motion/            # Animations tutorial
+    │           ├── motion/            # Animations tutorial
+    │           └── pokemon/           # Pokemon Master/Detail
+    │               ├── +page.svelte   # Master: List of 25 Pokemon
+    │               └── [name]/
+    │                   ├── +page.server.ts # Server load function
+    │                   └── +page.svelte # Detail: Individual Pokemon info
     ├── static/                        # Static assets
     ├── vite.config.ts                 # Vite configuration
     ├── svelte.config.js               # SvelteKit configuration
@@ -119,6 +161,7 @@ DWDD3770/
 - **[src/lib/global/](my-skeleton-app/src/lib/global/)** - Global state and authentication management
 - **[src/lib/utils/](my-skeleton-app/src/lib/utils/)** - Helper functions and utilities
 - **[src/routes/api/auth/](my-skeleton-app/src/routes/api/auth/)** - Authentication API endpoints
+- **[src/routes/tutorial/pokemon/](my-skeleton-app/src/routes/tutorial/pokemon/)** - Pokemon Master/Detail implementation
 
 ---
 
@@ -169,6 +212,7 @@ The app includes comprehensive tutorials covering Svelte 5 fundamentals:
 | 🔗 **Bindings** | `/tutorial/bindings` | Two-way data binding with `bind:` | [bindings/+page.svelte](my-skeleton-app/src/routes/tutorial/bindings/+page.svelte) |
 | 💅 **Classes & Styles** | `/tutorial/classes-styles` | Dynamic class and style bindings | [classes-styles/+page.svelte](my-skeleton-app/src/routes/tutorial/classes-styles/+page.svelte) |
 | 🎬 **Motion** | `/tutorial/motion` | Transitions, animations, and motion | [motion/+page.svelte](my-skeleton-app/src/routes/tutorial/motion/+page.svelte) |
+| 🎮 **Pokemon** | `/tutorial/pokemon` | Master/Detail routes, API integration, client-side fetching (25+ items, 9+ data points) | [pokemon/+page.svelte](my-skeleton-app/src/routes/tutorial/pokemon/+page.svelte) |
 
 ### Tutorial Features
 
@@ -248,6 +292,57 @@ The app includes a complete authentication system:
 
 ---
 
+## 🌐 API Integration
+
+### PokeAPI Integration
+
+The Pokemon Master/Detail pages demonstrate real-world API integration:
+
+```typescript
+// Fetch 25 random Pokemon
+const randomOffset = Math.floor(Math.random() * 800)
+const res = await fetch(`https://pokeapi.co/api/v2/pokemon?offset=${randomOffset}&limit=25`)
+const data = await res.json()
+
+// Fetch individual Pokemon details
+const response = await fetch(`https://pokeapi.co/api/v2/pokemon/${name}`)
+const pokemon = await response.json()
+```
+
+**Key Features:**
+- **Client-Side Fetching** - Uses `onMount()` for browser-based data fetching
+- **Error Handling** - Graceful fallbacks for failed requests
+- **Loading States** - User-friendly loading indicators
+- **Type Safety** - TypeScript types for API responses
+
+**Why Client-Side?**  
+The Pokemon data is fetched client-side to bypass potential DNS issues with server-side Node.js fetch, demonstrating the flexibility of SvelteKit's hybrid approach.
+
+---
+
+## 📊 Data Visualization
+
+### Pokemon Stats Progress Bars
+
+The Pokemon detail page features animated progress bars for stat visualization:
+
+```svelte
+<div class="progress-bar">
+  <div 
+    class="progress-bar-fill"
+    style="width: {Math.min((stat.base_stat / 255) * 100, 100)}%"
+  ></div>
+</div>
+```
+
+**Features:**
+- **Animated Fills** - Smooth CSS transitions (0.5s ease)
+- **Percentage-Based** - Stats scaled to 0-100% (max stat = 255)
+- **Color-Coded** - Rose theme gradient (#ec4899 to #f472b6) for visual appeal
+- **Responsive** - Adapts to container width
+
+---
+
 ## ⚙️ Configuration
 
 ### Build & Development
@@ -290,7 +385,8 @@ The app is configured for **Vercel** deployment using `@sveltejs/adapter-vercel`
 - **[Prettier](https://prettier.io/)** - Code formatting
 - **[Shiki](https://shiki.style/)** - Syntax highlighting
 
-### Utilities
+### APIs & Data
+- **[PokeAPI](https://pokeapi.co/)** - RESTful Pokemon API
 - **[@faker-js/faker](https://fakerjs.dev/)** - Generate fake data (used in `logic`)
 - **[marked](https://marked.js.org/)** - Markdown parser (used in `bindings`)
 
@@ -340,6 +436,18 @@ This project demonstrates:
     - Gradient backgrounds
     - Interactive components
     - Mobile-first responsive design
+11. **✅ Master/Detail Pattern** - Pokemon list and detail pages
+    - Dynamic routing with `[name]` parameters
+    - Data fetching and state management
+    - Error handling and loading states
+12. **✅ API Integration** - Real-world data fetching
+    - RESTful API consumption (PokeAPI)
+    - Client-side vs server-side fetching
+    - Async data handling with `onMount()`
+13. **✅ Data Visualization** - Animated progress bars and charts
+    - Percentage-based calculations
+    - CSS animations and transitions
+    - Responsive data displays
 
 ---
 
@@ -363,6 +471,18 @@ Explore Svelte's built-in animation capabilities:
 - **Custom Transitions**: Create your own animation functions
 - **Animation Parameters**: Control duration, delay, and easing
 - **Deferred Transitions**: Coordinate animations across components
+
+### Pokemon Master/Detail (`/tutorial/pokemon`)
+
+Real-world application demonstrating:
+
+- **Master Page**: List of 25 random Pokemon with grid layout
+- **Detail Page**: Comprehensive Pokemon information (9+ data points)
+- **Dynamic Routes**: SvelteKit's file-based routing with `[name]` parameters
+- **API Integration**: Fetching from external RESTful API (PokeAPI)
+- **Error Handling**: Graceful fallbacks for network issues or missing Pokemon
+- **Loading States**: User feedback during data fetching
+- **Data Visualization**: Animated progress bars for Pokemon base stats
 
 ---
 
@@ -392,6 +512,7 @@ The app uses [`@sveltejs/adapter-vercel`](my-skeleton-app/svelte.config.js) for 
 - [Skeleton UI Documentation](https://www.skeleton.dev/)
 - [TailwindCSS Documentation](https://tailwindcss.com/docs)
 - [Kinde Auth Documentation](https://kinde.com/docs/)
+- [PokeAPI Documentation](https://pokeapi.co/docs/v2)
 
 ### Tutorials Used
 - [Svelte 5 Tutorial](https://svelte.dev/tutorial/svelte/welcome-to-svelte)
