@@ -29,7 +29,7 @@
 			{#each pokeDex as pokemon}
 				<a 
 					href={`/tutorial/pokemon/${pokemon.name}`} 
-					class="btn variant-ghost-primary capitalize hover:variant-filled-primary transition-all"
+					class="btn variant-ghost-primary capitalize hover:variant-filled-primary transition-all !text-primary-700 hover:!text-white"
 				>
 					{pokemon.name}
 				</a>

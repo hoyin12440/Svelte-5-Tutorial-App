@@ -24,27 +24,25 @@
 					Tutorial App
 				</h1>
 
-				<!-- Subtitle -->
-				<p class="text-lg md:text-xl text-surface-600 mb-8 max-w-2xl mx-auto leading-relaxed">
-					Learn modern web development with Svelte 5's revolutionary runes system. 
-					Interactive tutorials, beautiful UI components, and real-time examples.
-				</p>
-
-				<!-- Feature Badges -->
+			<!-- Subtitle -->
+			<p class="text-lg md:text-xl text-surface-800 mb-8 max-w-2xl mx-auto leading-relaxed">
+				Learn modern web development with Svelte 5's revolutionary runes system. 
+				Interactive tutorials, beautiful UI components, and real-time examples.
+			</p>				<!-- Feature Badges -->
 				<div class="flex flex-wrap justify-center gap-3 mb-12">
-					<span class="badge variant-filled-primary">🚀 SvelteKit</span>
-					<span class="badge variant-filled-secondary">⚡ Svelte 5 Runes</span>
-					<span class="badge variant-filled-tertiary">🎨 Skeleton UI</span>
-					<span class="badge variant-filled-warning">💨 TailwindCSS</span>
-					<span class="badge variant-filled-success">📱 Responsive</span>
+					<span class="badge text-surface-900">🚀 SvelteKit</span>
+					<span class="badge text-surface-900">⚡ Svelte 5 Runes</span>
+					<span class="badge text-surface-900">🎨 Skeleton UI</span>
+					<span class="badge text-surface-900">💨 TailwindCSS</span>
+					<span class="badge text-surface-900">📱 Responsive</span>
 				</div>
 
 				<!-- Action Buttons -->
 				<div class="flex flex-col sm:flex-row gap-4 justify-center mb-16">
-					<a href="/tutorial" class="btn btn-lg variant-filled-primary">
+					<a href="/tutorial" class="btn btn-lg variant-filled-primary !text-surface-900">
 						🚀 Start Learning
 					</a>
-					<a href="https://github.com/hoyin12440/DWDD3770" target="_blank" class="btn btn-lg variant-ghost-surface">
+					<a href="https://github.com/hoyin12440/DWDD3770" target="_blank" class="btn btn-lg variant-ghost-surface !text-surface-900">
 						📋 View Source
 					</a>
 				</div>
@@ -58,18 +56,18 @@
 					Try It Now! 🎯
 				</h2>
 				
-				<div class="bg-surface-50/50 backdrop-blur rounded-3xl p-8 border border-surface-300/20 shadow-xl">
-					<p class="text-center text-surface-600 mb-6">
-						This counter uses Svelte 5's global state management with <code class="code">$state</code>
-					</p>
-					
-					<div class="flex justify-center">
-						<Counter />
-					</div>
-					
-					<p class="text-sm text-center text-surface-500 mt-4">
-						Try clicking it! The state is shared across the entire app.
-					</p>
+			<div class="bg-surface-50/50 backdrop-blur rounded-3xl p-8 border border-surface-300/20 shadow-xl">
+				<p class="text-center text-surface-800 mb-6">
+					This counter uses Svelte 5's global state management with <code class="code">$state</code>
+				</p>
+				
+				<div class="flex justify-center">
+					<Counter />
+				</div>
+				
+				<p class="text-sm text-center text-surface-700 mt-4">
+					Try clicking it! The state is shared across the entire app.
+				</p>
 				</div>
 			</div>
 		</div>
@@ -85,56 +83,56 @@
 					<!-- Reactivity Card -->
 					<a href="/tutorial/reactivity" class="tutorial-card group">
 						<div class="text-3xl mb-4">⚡</div>
-						<h3 class="text-xl font-bold mb-2">Reactivity</h3>
+						<h3 class="text-xl font-bold mb-2 text-surface-600">Reactivity</h3>
 						<p class="text-surface-600 text-sm">Learn <code>$state</code>, <code>$derived</code>, and <code>$effect</code></p>
 					</a>
 
 					<!-- Props Card -->
 					<a href="/tutorial/props" class="tutorial-card group">
 						<div class="text-3xl mb-4">📦</div>
-						<h3 class="text-xl font-bold mb-2">Props</h3>
+						<h3 class="text-xl font-bold mb-2 text-surface-600">Props</h3>
 						<p class="text-surface-600 text-sm">Modern component props with <code>$props()</code></p>
 					</a>
 
 					<!-- Logic Card -->
 					<a href="/tutorial/logic" class="tutorial-card group">
 						<div class="text-3xl mb-4">🔀</div>
-						<h3 class="text-xl font-bold mb-2">Logic</h3>
+						<h3 class="text-xl font-bold mb-2 text-surface-600">Logic</h3>
 						<p class="text-surface-600 text-sm">Control flow with <code>{'#if'}</code> and <code>{'#each'}</code></p>
 					</a>
 
 					<!-- Events Card -->
 					<a href="/tutorial/events" class="tutorial-card group">
 						<div class="text-3xl mb-4">🖱️</div>
-						<h3 class="text-xl font-bold mb-2">Events</h3>
+						<h3 class="text-xl font-bold mb-2 text-surface-600">Events</h3>
 						<p class="text-surface-600 text-sm">Handle user interactions and custom events</p>
 					</a>
 
 					<!-- Bindings Card -->
 					<a href="/tutorial/bindings" class="tutorial-card group">
 						<div class="text-3xl mb-4">🔗</div>
-						<h3 class="text-xl font-bold mb-2">Bindings</h3>
+						<h3 class="text-xl font-bold mb-2 text-surface-600">Bindings</h3>
 						<p class="text-surface-600 text-sm">Two-way data binding with forms</p>
 					</a>
 
 					<!-- Classes & Styles Card -->
 					<a href="/tutorial/classes-styles" class="tutorial-card group">
 						<div class="text-3xl mb-4">💅</div>
-						<h3 class="text-xl font-bold mb-2">Classes & Styles</h3>
+						<h3 class="text-xl font-bold mb-2 text-surface-600">Classes & Styles</h3>
 						<p class="text-surface-600 text-sm">Dynamic styling and CSS bindings</p>
 					</a>
 
 					<!-- Motion Card -->
 					<a href="/tutorial/motion" class="tutorial-card group">
 						<div class="text-3xl mb-4">🎬</div>
-						<h3 class="text-xl font-bold mb-2">Motion</h3>
+						<h3 class="text-xl font-bold mb-2 text-surface-600">Motion</h3>
 						<p class="text-surface-600 text-sm">Transitions, animations, and effects</p>
 					</a>
 
 					<!-- Pokemon Card -->
 					<a href="/tutorial/pokemon" class="tutorial-card group">
 						<div class="text-3xl mb-4">🎮</div>
-						<h3 class="text-xl font-bold mb-2">Pokédex</h3>
+						<h3 class="text-xl font-bold mb-2 text-surface-600">Pokédex</h3>
 						<p class="text-surface-600 text-sm">API fetching, client-side rendering, and data handling</p>
 					</a>
 				</div>
@@ -148,19 +146,17 @@
 					Authentication Demo 🔐
 				</h2>
 				
-				<div class="bg-surface-50/50 backdrop-blur rounded-2xl p-6 border border-surface-300/20">
-					<p class="text-surface-600 mb-6">
-						Test the authentication system with Kinde Auth
-					</p>
-					
-					<div class="flex flex-wrap justify-center gap-3">
-						<a href="/api/auth/login" class="btn variant-filled-primary">
+			<div class="bg-surface-50/50 backdrop-blur rounded-2xl p-6 border border-surface-300/20">
+				<p class="text-surface-800 mb-6">
+					Test the authentication system with Kinde Auth
+				</p>					<div class="flex flex-wrap justify-center gap-3">
+						<a href="/api/auth/login" class="btn variant-filled-primary !text-surface-900">
 							🚪 Login
 						</a>
-						<a href="/api/auth/register" class="btn variant-filled-secondary">
+						<a href="/api/auth/register" class="btn variant-filled-secondary !text-surface-900">
 							📝 Register
 						</a>
-						<a href="/api/auth/logout" class="btn variant-ghost-surface">
+						<a href="/api/auth/logout" class="btn variant-ghost-surface !text-surface-900">
 							🚪 Logout
 						</a>
 					</div>
@@ -173,10 +169,10 @@
 	<footer class="border-t border-surface-300/20 bg-surface-50/50 backdrop-blur">
 		<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8">
 			<div class="text-center">
-				<p class="text-surface-600 mb-2">
+				<p class="text-surface-800 mb-2">
 					Built with ❤️ using Svelte 5 & SvelteKit
 				</p>
-				<p class="text-sm text-surface-500">
+				<p class="text-sm text-surface-700">
 					Visit <a href="https://svelte.dev/docs/kit" class="underline hover:text-primary-600 transition-colors">svelte.dev/docs/kit</a> 
 					to read the documentation
 				</p>

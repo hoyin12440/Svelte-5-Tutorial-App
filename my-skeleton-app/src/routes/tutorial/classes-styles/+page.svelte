@@ -31,17 +31,17 @@ let cardColor = $state('#fef3c7')
         <p class="text-sm">Dynamic rotation with style: directive</p>
         <div class="flex gap-2">
             <button 
-                class="btn variant-filled-primary"
+                class="btn variant-filled-primary !text-white"
                 onclick={() => rotation -= 45}>
                 ↺ Left
             </button>
             <button 
-                class="btn variant-filled-primary"
+                class="btn variant-filled-primary !text-white"
                 onclick={() => rotation += 45}>
                 Right ↻
             </button>
             <button 
-                class="btn variant-filled-secondary"
+                class="btn variant-filled-secondary !text-white"
                 onclick={() => rotation = 0}>
                 Reset
             </button>

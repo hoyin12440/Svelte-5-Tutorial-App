@@ -26,7 +26,7 @@
 </script>
 
 <main class="max-w-4xl mx-auto p-6">
-	<a href="/tutorial/pokemon" class="btn variant-ghost-primary mb-6 inline-block">
+	<a href="/tutorial/pokemon" class="btn variant-ghost-primary mb-6 inline-block !text-primary-700">
 		← Back to Pokédex
 	</a>
 
@@ -42,7 +42,7 @@
 			<div class="text-6xl mb-4">😢</div>
 			<h2 class="h2 mb-4">Pokemon Not Found</h2>
 			<p class="text-lg mb-6 text-surface-700">{error}</p>
-			<a href="/tutorial/pokemon" class="btn variant-filled-primary">
+			<a href="/tutorial/pokemon" class="btn variant-filled-primary !text-white">
 				Return to Pokédex
 			</a>
 		</div>
@@ -94,7 +94,7 @@
 					<h3 class="h3 mb-3">Types</h3>
 					<div class="flex gap-3 flex-wrap justify-center">
 						{#each pokemon.types as type}
-							<span class="badge variant-filled-secondary text-lg py-2 px-4 capitalize">
+							<span class="badge variant-soft-secondary text-lg py-2 px-4 capitalize">
 								{type.type.name}
 							</span>
 						{/each}
@@ -106,7 +106,7 @@
 					<h3 class="h3 mb-3">Abilities</h3>
 					<div class="flex gap-3 flex-wrap justify-center">
 						{#each pokemon.abilities as ability}
-							<span class="badge variant-filled-tertiary text-lg py-2 px-4 capitalize">
+							<span class="badge variant-soft-tertiary text-lg py-2 px-4 capitalize">
 								{ability.ability.name.replace('-', ' ')}
 								{#if ability.is_hidden}
 									<span class="text-xs">(Hidden)</span>
@@ -142,7 +142,7 @@
 
 			<!-- Back Button at Bottom -->
 			<div class="text-center mt-8">
-				<a href="/tutorial/pokemon" class="btn variant-filled-primary">
+				<a href="/tutorial/pokemon" class="btn variant-filled-primary !text-white">
 					← Back to Pokédex
 				</a>
 			</div>
