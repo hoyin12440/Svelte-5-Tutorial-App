@@ -15,13 +15,7 @@
 				throw new Error('Pokemon not found');
 			}
 			
-			const retrievedPokemon = await response.json();
-			
-			pokemon = {
-				name: retrievedPokemon.name,
-				id: retrievedPokemon.id,
-				image: retrievedPokemon.sprites.other['official-artwork'].front_default
-			};
+			pokemon = await response.json();
 		} catch (err) {
 			console.error('Error fetching Pokemon:', err);
 			error = err instanceof Error ? err.message : 'Failed to load Pokemon';
@@ -32,51 +26,143 @@
 </script>
 
 <main class="max-w-4xl mx-auto p-6">
-	<div class="bg-gradient-to-br from-primary-50 to-secondary-50 rounded-3xl p-8 shadow-xl">
-		{#if loading}
-			<!-- Loading State -->
-			<div class="text-center py-12">
-				<div class="text-6xl mb-4 animate-bounce">⚡</div>
-				<p class="text-xl text-surface-600">Loading Pokemon...</p>
+	<a href="/tutorial/pokemon" class="btn variant-ghost-primary mb-6 inline-block">
+		← Back to Pokédex
+	</a>
+
+	{#if loading}
+		<!-- Loading State -->
+		<div class="text-center py-20">
+			<div class="text-6xl mb-4 animate-bounce">⚡</div>
+			<p class="text-xl text-surface-600">Loading Pokemon...</p>
+		</div>
+	{:else if error}
+		<!-- Error State -->
+		<div class="card p-8 text-center bg-error-50 border-error-300">
+			<div class="text-6xl mb-4">😢</div>
+			<h2 class="h2 mb-4">Pokemon Not Found</h2>
+			<p class="text-lg mb-6 text-surface-700">{error}</p>
+			<a href="/tutorial/pokemon" class="btn variant-filled-primary">
+				Return to Pokédex
+			</a>
+		</div>
+	{:else if pokemon}
+		<!-- Success State -->
+		<div class="card p-8 preset-filled-primary-50-950">
+			<!-- Pokemon Image -->
+			<div class="text-center mb-6">
+				<img 
+					src={pokemon.sprites.other['official-artwork'].front_default || pokemon.sprites.front_default} 
+					alt={pokemon.name}
+					class="w-64 h-64 mx-auto drop-shadow-2xl"
+				/>
 			</div>
-		{:else if error}
-			<!-- Error State -->
-			<div class="text-center">
-				<div class="text-6xl mb-4">😢</div>
-				<h1 class="text-3xl font-bold mb-4 text-error-600 capitalize">
-					{data.pokemonName}
-				</h1>
-				<p class="text-lg text-surface-600 mb-6">
-					{error}
-				</p>
+
+			<!-- Pokemon Name -->
+			<h1 class="h1 text-center capitalize mb-8">
+				{pokemon.name}
+			</h1>
+
+			<!-- Pokemon Stats Grid -->
+			<div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+				<!-- ID -->
+				<div class="card p-4 variant-ghost-surface">
+					<h3 class="h3 mb-2">Pokédex Number</h3>
+					<p class="text-2xl font-bold">#{pokemon.id.toString().padStart(3, '0')}</p>
+				</div>
+
+				<!-- Height -->
+				<div class="card p-4 variant-ghost-surface">
+					<h3 class="h3 mb-2">Height</h3>
+					<p class="text-2xl font-bold">{(pokemon.height / 10).toFixed(1)} m</p>
+				</div>
+
+				<!-- Weight -->
+				<div class="card p-4 variant-ghost-surface">
+					<h3 class="h3 mb-2">Weight</h3>
+					<p class="text-2xl font-bold">{(pokemon.weight / 10).toFixed(1)} kg</p>
+				</div>
+
+				<!-- Base Experience -->
+				<div class="card p-4 variant-ghost-surface">
+					<h3 class="h3 mb-2">Base Experience</h3>
+					<p class="text-2xl font-bold">{pokemon.base_experience}</p>
+				</div>
+
+				<!-- Types -->
+				<div class="card p-4 variant-ghost-surface md:col-span-2">
+					<h3 class="h3 mb-3">Types</h3>
+					<div class="flex gap-3 flex-wrap justify-center">
+						{#each pokemon.types as type}
+							<span class="badge variant-filled-secondary text-lg py-2 px-4 capitalize">
+								{type.type.name}
+							</span>
+						{/each}
+					</div>
+				</div>
+
+				<!-- Abilities -->
+				<div class="card p-4 variant-ghost-surface md:col-span-2">
+					<h3 class="h3 mb-3">Abilities</h3>
+					<div class="flex gap-3 flex-wrap justify-center">
+						{#each pokemon.abilities as ability}
+							<span class="badge variant-filled-tertiary text-lg py-2 px-4 capitalize">
+								{ability.ability.name.replace('-', ' ')}
+								{#if ability.is_hidden}
+									<span class="text-xs">(Hidden)</span>
+								{/if}
+							</span>
+						{/each}
+					</div>
+				</div>
+
+				<!-- Base Stats -->
+				<div class="card p-4 variant-ghost-surface md:col-span-2">
+					<h3 class="h3 mb-4">Base Stats</h3>
+					<div class="space-y-3">
+						{#each pokemon.stats as stat}
+							<div>
+								<div class="flex justify-between text-sm mb-1">
+									<span class="capitalize font-semibold">
+										{stat.stat.name.replace('-', ' ')}:
+									</span>
+									<span class="font-bold">{stat.base_stat}</span>
+								</div>
+								<div class="progress-bar">
+									<div 
+										class="progress-bar-fill variant-filled-secondary" 
+										style="width: {Math.min((stat.base_stat / 255) * 100, 100)}%"
+									></div>
+								</div>
+							</div>
+						{/each}
+					</div>
+				</div>
+			</div>
+
+			<!-- Back Button at Bottom -->
+			<div class="text-center mt-8">
 				<a href="/tutorial/pokemon" class="btn variant-filled-primary">
 					← Back to Pokédex
 				</a>
 			</div>
-		{:else if pokemon}
-			<!-- Success State -->
-			<div class="text-center">
-				<h1 class="text-4xl font-bold mb-6 capitalize">
-					{pokemon.name}
-				</h1>
-				<div class="mb-6">
-					<img 
-						src={pokemon.image} 
-						alt={pokemon.name}
-						class="mx-auto w-64 h-64 object-contain drop-shadow-2xl"
-					/>
-				</div>
-				<div class="inline-block bg-surface-50 rounded-2xl px-6 py-3 shadow-lg mb-6">
-					<p class="text-xl font-semibold text-surface-700">
-						ID: #{pokemon.id}
-					</p>
-				</div>
-				<div class="mt-6">
-					<a href="/tutorial/pokemon" class="btn variant-ghost-surface">
-						← Back to Pokédex
-					</a>
-				</div>
-			</div>
-		{/if}
-	</div>
+		</div>
+	{/if}
 </main>
+
+<style>
+	.progress-bar {
+		width: 100%;
+		height: 10px;
+		background-color: rgba(0, 0, 0, 0.1);
+		border-radius: 5px;
+		overflow: hidden;
+	}
+	
+	.progress-bar-fill {
+		height: 100%;
+		transition: width 0.5s ease;
+		border-radius: 5px;
+		background: linear-gradient(90deg, #ec4899 0%, #f472b6 100%);
+	}
+</style>
