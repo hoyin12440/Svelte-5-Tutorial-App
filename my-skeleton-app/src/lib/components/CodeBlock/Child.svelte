@@ -1,6 +1,6 @@
 <script lang="ts">
 
-    let { name = 'Thor' } = $props()
+    let { name = 'Jacky' } = $props()
     
 </script>
 
