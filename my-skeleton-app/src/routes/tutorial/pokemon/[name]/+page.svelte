@@ -25,88 +25,96 @@
 	});
 </script>
 
-<main class="max-w-4xl mx-auto p-6">
-	<a href="/tutorial/pokemon" class="btn variant-ghost-primary mb-6 inline-block !text-primary-700">
-		← Back to Pokédex
-	</a>
+<div class="min-h-screen bg-gradient-to-br from-primary-50 via-secondary-50 to-tertiary-50">
+	<div class="max-w-5xl mx-auto p-6">
+		<a href="/tutorial/pokemon" class="btn variant-ghost-primary mb-6 inline-block !text-surface-900 hover:!text-primary-600">
+			← Back to Pokédex
+		</a>
 
-	{#if loading}
-		<!-- Loading State -->
-		<div class="text-center py-20">
-			<div class="text-6xl mb-4 animate-bounce">⚡</div>
-			<p class="text-xl text-surface-600">Loading Pokemon...</p>
-		</div>
-	{:else if error}
-		<!-- Error State -->
-		<div class="card p-8 text-center bg-error-50 border-error-300">
-			<div class="text-6xl mb-4">😢</div>
-			<h2 class="h2 mb-4">Pokemon Not Found</h2>
-			<p class="text-lg mb-6 text-surface-700">{error}</p>
-			<a href="/tutorial/pokemon" class="btn variant-filled-primary !text-white">
-				Return to Pokédex
-			</a>
-		</div>
-	{:else if pokemon}
-		<!-- Success State -->
-		<div class="card p-8 preset-filled-primary-50-950">
-			<!-- Pokemon Image -->
-			<div class="text-center mb-6">
-				<img 
-					src={pokemon.sprites.other['official-artwork'].front_default || pokemon.sprites.front_default} 
-					alt={pokemon.name}
-					class="w-64 h-64 mx-auto drop-shadow-2xl"
-				/>
+		{#if loading}
+			<!-- Loading State -->
+			<div class="bg-surface-50/80 backdrop-blur rounded-3xl p-16 text-center border border-surface-300/20 shadow-xl">
+				<div class="text-8xl mb-6 animate-bounce">⚡</div>
+				<p class="text-2xl font-semibold text-surface-900">Loading Pokemon...</p>
 			</div>
-
-			<!-- Pokemon Name -->
-			<h1 class="h1 text-center capitalize mb-8">
-				{pokemon.name}
-			</h1>
-
-			<!-- Pokemon Stats Grid -->
-			<div class="grid grid-cols-1 md:grid-cols-2 gap-6">
-				<!-- ID -->
-				<div class="card p-4 variant-ghost-surface">
-					<h3 class="h3 mb-2">Pokédex Number</h3>
-					<p class="text-2xl font-bold">#{pokemon.id.toString().padStart(3, '0')}</p>
+		{:else if error}
+			<!-- Error State -->
+			<div class="bg-surface-50/80 backdrop-blur rounded-3xl p-12 text-center border border-error-300 shadow-xl">
+				<div class="text-8xl mb-6">😢</div>
+				<h2 class="text-3xl font-bold mb-4 text-surface-900">Pokemon Not Found</h2>
+				<p class="text-lg mb-6 text-surface-700">{error}</p>
+				<a href="/tutorial/pokemon" class="btn variant-filled-primary !text-white">
+					Return to Pokédex
+				</a>
+			</div>
+		{:else if pokemon}
+			<!-- Success State -->
+			<div class="bg-surface-50/80 backdrop-blur rounded-3xl p-8 border border-surface-300/20 shadow-xl">
+				<!-- Pokemon Image & Name -->
+				<div class="bg-white/50 rounded-2xl p-8 mb-6 text-center">
+					<div class="bg-gradient-to-br from-primary-100 to-secondary-100 rounded-2xl p-8 inline-block mb-6">
+						<img 
+							src={pokemon.sprites.other['official-artwork'].front_default || pokemon.sprites.front_default} 
+							alt={pokemon.name}
+							class="w-64 h-64 mx-auto drop-shadow-2xl"
+						/>
+					</div>
+					<h1 class="text-5xl font-bold capitalize mb-2 text-surface-900">
+						{pokemon.name}
+					</h1>
+					<p class="text-surface-700 text-xl">#{pokemon.id.toString().padStart(3, '0')}</p>
 				</div>
 
-				<!-- Height -->
-				<div class="card p-4 variant-ghost-surface">
-					<h3 class="h3 mb-2">Height</h3>
-					<p class="text-2xl font-bold">{(pokemon.height / 10).toFixed(1)} m</p>
+				<!-- Quick Stats -->
+				<div class="grid grid-cols-1 md:grid-cols-3 gap-4 mb-6">
+					<!-- Height -->
+					<div class="bg-white/50 rounded-xl p-6 text-center">
+						<div class="text-3xl mb-2">📏</div>
+						<h3 class="text-surface-700 font-medium mb-1">Height</h3>
+						<p class="text-2xl font-bold text-surface-900">{(pokemon.height / 10).toFixed(1)} m</p>
+					</div>
+
+					<!-- Weight -->
+					<div class="bg-white/50 rounded-xl p-6 text-center">
+						<div class="text-3xl mb-2">⚖️</div>
+						<h3 class="text-surface-700 font-medium mb-1">Weight</h3>
+						<p class="text-2xl font-bold text-surface-900">{(pokemon.weight / 10).toFixed(1)} kg</p>
+					</div>
+
+					<!-- Base Experience -->
+					<div class="bg-white/50 rounded-xl p-6 text-center">
+						<div class="text-3xl mb-2">⭐</div>
+						<h3 class="text-surface-700 font-medium mb-1">Base XP</h3>
+						<p class="text-2xl font-bold text-surface-900">{pokemon.base_experience}</p>
+					</div>
 				</div>
 
-				<!-- Weight -->
-				<div class="card p-4 variant-ghost-surface">
-					<h3 class="h3 mb-2">Weight</h3>
-					<p class="text-2xl font-bold">{(pokemon.weight / 10).toFixed(1)} kg</p>
-				</div>
-
-				<!-- Base Experience -->
-				<div class="card p-4 variant-ghost-surface">
-					<h3 class="h3 mb-2">Base Experience</h3>
-					<p class="text-2xl font-bold">{pokemon.base_experience}</p>
-				</div>
-
-				<!-- Types -->
-				<div class="card p-4 variant-ghost-surface md:col-span-2">
-					<h3 class="h3 mb-3">Types</h3>
+				<!-- Types & Abilities -->
+				<div class="grid md:grid-cols-2 gap-4 mb-6">
+					<!-- Types -->
+					<div class="bg-white/50 rounded-xl p-6">
+						<h3 class="text-xl font-bold text-surface-900 mb-4 text-center">
+							<span class="text-2xl mr-2">🎭</span>
+							Types
+						</h3>
 					<div class="flex gap-3 flex-wrap justify-center">
 						{#each pokemon.types as type}
-							<span class="badge variant-soft-secondary text-lg py-2 px-4 capitalize">
+							<span class="badge variant-soft-secondary text-lg py-2 px-4 capitalize !text-surface-900">
 								{type.type.name}
 							</span>
 						{/each}
 					</div>
-				</div>
+					</div>
 
-				<!-- Abilities -->
-				<div class="card p-4 variant-ghost-surface md:col-span-2">
-					<h3 class="h3 mb-3">Abilities</h3>
+					<!-- Abilities -->
+					<div class="bg-white/50 rounded-xl p-6">
+						<h3 class="text-xl font-bold text-surface-900 mb-4 text-center">
+							<span class="text-2xl mr-2">✨</span>
+							Abilities
+						</h3>
 					<div class="flex gap-3 flex-wrap justify-center">
 						{#each pokemon.abilities as ability}
-							<span class="badge variant-soft-tertiary text-lg py-2 px-4 capitalize">
+							<span class="badge variant-soft-tertiary text-lg py-2 px-4 capitalize !text-surface-900">
 								{ability.ability.name.replace('-', ' ')}
 								{#if ability.is_hidden}
 									<span class="text-xs">(Hidden)</span>
@@ -114,23 +122,27 @@
 							</span>
 						{/each}
 					</div>
+					</div>
 				</div>
 
 				<!-- Base Stats -->
-				<div class="card p-4 variant-ghost-surface md:col-span-2">
-					<h3 class="h3 mb-4">Base Stats</h3>
-					<div class="space-y-3">
+				<div class="bg-white/50 rounded-xl p-6">
+					<h3 class="text-xl font-bold text-surface-900 mb-4 text-center">
+						<span class="text-2xl mr-2">📊</span>
+						Base Stats
+					</h3>
+					<div class="space-y-4">
 						{#each pokemon.stats as stat}
 							<div>
-								<div class="flex justify-between text-sm mb-1">
-									<span class="capitalize font-semibold">
-										{stat.stat.name.replace('-', ' ')}:
+								<div class="flex justify-between text-sm mb-2">
+									<span class="capitalize font-semibold text-surface-900">
+										{stat.stat.name.replace('-', ' ')}
 									</span>
-									<span class="font-bold">{stat.base_stat}</span>
+									<span class="font-bold text-primary-600">{stat.base_stat}</span>
 								</div>
 								<div class="progress-bar">
 									<div 
-										class="progress-bar-fill variant-filled-secondary" 
+										class="progress-bar-fill" 
 										style="width: {Math.min((stat.base_stat / 255) * 100, 100)}%"
 									></div>
 								</div>
@@ -138,17 +150,17 @@
 						{/each}
 					</div>
 				</div>
-			</div>
 
-			<!-- Back Button at Bottom -->
-			<div class="text-center mt-8">
-				<a href="/tutorial/pokemon" class="btn variant-filled-primary !text-white">
-					← Back to Pokédex
-				</a>
+				<!-- Back Button at Bottom -->
+				<div class="text-center mt-6">
+					<a href="/tutorial/pokemon" class="btn variant-filled-primary !text-white">
+						← Back to Pokédex
+					</a>
+				</div>
 			</div>
-		</div>
-	{/if}
-</main>
+		{/if}
+	</div>
+</div>
 
 <style>
 	.progress-bar {
