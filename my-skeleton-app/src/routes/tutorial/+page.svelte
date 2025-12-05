@@ -1,29 +1,9 @@
 <script lang="ts">
-    import Bigintro from '$lib/components/CodeBlock/Bigintro.svelte';
 </script>
 
 <!-- Tutorial Home Page with Modern Design -->
 <div class="min-h-screen bg-gradient-to-br from-primary-50 via-secondary-50 to-tertiary-50">
     <main class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16">
-        <!-- Hero Section -->
-        <div class="text-center mb-16">
-            <div class="mb-8">
-                <Bigintro />
-            </div>
-            
-            <h1 class="text-4xl md:text-5xl lg:text-6xl font-extrabold text-surface-900 mb-6">
-                <span class="bg-gradient-to-r from-primary-600 via-secondary-600 to-tertiary-600 bg-clip-text text-transparent">
-                    Svelte 5 Tutorials
-                </span>
-            </h1>
-            
-            <p class="text-lg md:text-xl text-surface-800 max-w-3xl mx-auto leading-relaxed">
-                Master modern web development with interactive, hands-on tutorials. 
-                Learn Svelte 5's revolutionary <strong>runes system</strong>, build dynamic components, 
-                and create beautiful user interfaces.
-            </p>
-        </div>
-
         <!-- Tutorial Cards Grid -->
         <div class="max-w-6xl mx-auto">
             <h2 class="text-3xl font-bold text-center mb-12 text-surface-900">
