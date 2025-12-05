@@ -72,73 +72,6 @@
 			</div>
 		</div>
 
-		<!-- Tutorial Grid -->
-		<div class="pb-20">
-			<div class="max-w-6xl mx-auto">
-				<h2 class="text-3xl font-bold text-center mb-12 text-surface-900">
-					What You'll Learn 📚
-				</h2>
-				
-				<div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
-					<!-- Reactivity Card -->
-					<a href="/tutorial/reactivity" class="tutorial-card group">
-						<div class="text-3xl mb-4">⚡</div>
-						<h3 class="text-xl font-bold mb-2 text-surface-600">Reactivity</h3>
-						<p class="text-surface-600 text-sm">Learn <code>$state</code>, <code>$derived</code>, and <code>$effect</code></p>
-					</a>
-
-					<!-- Props Card -->
-					<a href="/tutorial/props" class="tutorial-card group">
-						<div class="text-3xl mb-4">📦</div>
-						<h3 class="text-xl font-bold mb-2 text-surface-600">Props</h3>
-						<p class="text-surface-600 text-sm">Modern component props with <code>$props()</code></p>
-					</a>
-
-					<!-- Logic Card -->
-					<a href="/tutorial/logic" class="tutorial-card group">
-						<div class="text-3xl mb-4">🔀</div>
-						<h3 class="text-xl font-bold mb-2 text-surface-600">Logic</h3>
-						<p class="text-surface-600 text-sm">Control flow with <code>{'#if'}</code> and <code>{'#each'}</code></p>
-					</a>
-
-					<!-- Events Card -->
-					<a href="/tutorial/events" class="tutorial-card group">
-						<div class="text-3xl mb-4">🖱️</div>
-						<h3 class="text-xl font-bold mb-2 text-surface-600">Events</h3>
-						<p class="text-surface-600 text-sm">Handle user interactions and custom events</p>
-					</a>
-
-					<!-- Bindings Card -->
-					<a href="/tutorial/bindings" class="tutorial-card group">
-						<div class="text-3xl mb-4">🔗</div>
-						<h3 class="text-xl font-bold mb-2 text-surface-600">Bindings</h3>
-						<p class="text-surface-600 text-sm">Two-way data binding with forms</p>
-					</a>
-
-					<!-- Classes & Styles Card -->
-					<a href="/tutorial/classes-styles" class="tutorial-card group">
-						<div class="text-3xl mb-4">💅</div>
-						<h3 class="text-xl font-bold mb-2 text-surface-600">Classes & Styles</h3>
-						<p class="text-surface-600 text-sm">Dynamic styling and CSS bindings</p>
-					</a>
-
-					<!-- Motion Card -->
-					<a href="/tutorial/motion" class="tutorial-card group">
-						<div class="text-3xl mb-4">🎬</div>
-						<h3 class="text-xl font-bold mb-2 text-surface-600">Motion</h3>
-						<p class="text-surface-600 text-sm">Transitions, animations, and effects</p>
-					</a>
-
-					<!-- Pokemon Card -->
-					<a href="/tutorial/pokemon" class="tutorial-card group">
-						<div class="text-3xl mb-4">🎮</div>
-						<h3 class="text-xl font-bold mb-2 text-surface-600">Pokédex</h3>
-						<p class="text-surface-600 text-sm">API fetching, client-side rendering, and data handling</p>
-					</a>
-				</div>
-			</div>
-		</div>
-
 		<!-- Auth Section -->
 		<div class="pb-20">
 			<div class="max-w-2xl mx-auto text-center">
@@ -182,23 +115,6 @@
 </div>
 
 <style>
-	.tutorial-card {
-		display: block;
-		padding: 1.5rem;
-		background-color: rgba(248 250 252 / 0.5);
-		backdrop-filter: blur(8px);
-		border-radius: 1rem;
-		border: 1px solid rgba(203 213 225 / 0.2);
-		transition: all 0.3s;
-	}
-	
-	.tutorial-card:hover {
-		border-color: rgba(147 51 234 / 0.3);
-		box-shadow: 0 10px 15px -3px rgba(0 0 0 / 0.1);
-		transform: translateY(-0.25rem);
-		background-color: rgba(241 245 249 / 0.5);
-	}
-	
 	.code {
 		padding: 0.25rem 0.5rem;
 		background-color: rgba(226 232 240 / 0.5);
