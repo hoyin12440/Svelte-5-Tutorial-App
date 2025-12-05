@@ -58,15 +58,18 @@
 				
 			<div class="bg-surface-50/50 backdrop-blur rounded-3xl p-8 border border-surface-300/20 shadow-xl">
 				<p class="text-center text-surface-800 mb-6">
-					This counter uses Svelte 5's global state management with <code class="code">$state</code>
+					These counters use Svelte 5's global state management with <code class="code">$state</code>
 				</p>
 				
-				<div class="flex justify-center">
+				<div class="flex flex-wrap justify-center gap-4">
+					<Counter />
+					<Counter />
+					<Counter />
 					<Counter />
 				</div>
 				
 				<p class="text-sm text-center text-surface-700 mt-4">
-					Try clicking it! The state is shared across the entire app.
+					Try clicking any counter! They all share the same state across the entire app.
 				</p>
 				</div>
 			</div>
