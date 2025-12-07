@@ -270,15 +270,15 @@
                     <div class="flex gap-3">
                         <span class="text-2xl">✅</span>
                         <div>
-                            <h3 class="font-semibold mb-1">Multiple Inputs</h3>
-                            <p class="text-sm">Bind the same value to different input types</p>
+                            <h3 class="font-semibold mb-1">Bind:checked</h3>
+                            <p class="text-sm">Single checkbox state</p>
                         </div>
                     </div>
                     <div class="flex gap-3">
                         <span class="text-2xl">✅</span>
                         <div>
-                            <h3 class="font-semibold mb-1">HTML Safety</h3>
-                            <p class="text-sm">Be careful with <code class="code">@html</code> to avoid XSS attacks</p>
+                            <h3 class="font-semibold mb-1">Bind:value</h3>
+                            <p class="text-sm">Single checkbox state</p>
                         </div>
                     </div>
                 </div>
