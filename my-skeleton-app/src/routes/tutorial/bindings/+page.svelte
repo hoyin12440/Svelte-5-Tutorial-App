@@ -239,11 +239,8 @@
                 <div class="mb-6">
                     <h2 class="text-2xl font-bold text-surface-900">
                         <span class="text-3xl mr-2">🔒</span>
-                        Security: HTML Injection Demo
+                        Component Binding Example
                     </h2>
-                    <p class="text-surface-700 mt-2">
-                        Understanding the risks of <code class="code">@html</code> directive
-                    </p>
                 </div>
                 <div class="bg-white/50 rounded-2xl p-6">
                     <InsecureQuestion />
