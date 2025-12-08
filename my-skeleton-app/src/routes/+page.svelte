@@ -1,7 +1,4 @@
 <script lang="ts">
-	import Counter from '$lib/components/CodeBlock/Counter.svelte';
-	import Bigintro from '$lib/components/CodeBlock/Bigintro.svelte';
-
 </script>
 
 <!-- Hero Section with Gradient Background -->
@@ -10,11 +7,6 @@
 	<main class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
 		<div class="pt-16 pb-20 text-center">
 			<div class="max-w-4xl mx-auto">
-				<!-- Welcome Message -->
-				<div class="mb-12">
-					<Bigintro />
-				</div>
-
 				<!-- Main Heading -->
 				<h1 class="text-4xl md:text-6xl lg:text-7xl font-extrabold text-surface-900 mb-6">
 					<span class="bg-gradient-to-r from-primary-600 via-secondary-600 to-tertiary-600 bg-clip-text text-transparent">
@@ -45,32 +37,6 @@
 					<a href="https://github.com/hoyin12440/DWDD3770" target="_blank" class="btn btn-lg variant-ghost-surface !text-surface-900">
 						📋 View Source
 					</a>
-				</div>
-			</div>
-		</div>
-
-		<!-- Interactive Demo Section -->
-		<div class="pb-20">
-			<div class="max-w-4xl mx-auto">
-				<h2 class="text-3xl font-bold text-center mb-8 text-surface-900">
-					Try It Now! 🎯
-				</h2>
-				
-			<div class="bg-surface-50/50 backdrop-blur rounded-3xl p-8 border border-surface-300/20 shadow-xl">
-				<p class="text-center text-surface-800 mb-6">
-					These counters use Svelte 5's global state management with <code class="code">$state</code>
-				</p>
-				
-				<div class="flex flex-wrap justify-center gap-4">
-					<Counter />
-					<Counter />
-					<Counter />
-					<Counter />
-				</div>
-				
-				<p class="text-sm text-center text-surface-700 mt-4">
-					Try clicking any counter! They all share the same state across the entire app.
-				</p>
 				</div>
 			</div>
 		</div>
@@ -116,14 +82,3 @@
 		</div>
 	</footer>
 </div>
-
-<style>
-	.code {
-		padding: 0.25rem 0.5rem;
-		background-color: rgba(226 232 240 / 0.5);
-		border-radius: 0.25rem;
-		font-size: 0.75rem;
-		font-family: ui-monospace, SFMono-Regular, "SF Mono", Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
-		color: rgb(67 56 202);
-	}
-</style>
