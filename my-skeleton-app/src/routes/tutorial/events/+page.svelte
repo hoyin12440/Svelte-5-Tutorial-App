@@ -18,7 +18,7 @@
     }
 
     function honk() {
-        alert("Honk! 🎺")
+        alert("Honk! ")
     }
 </script>
 
@@ -40,20 +40,20 @@
         <!-- What You'll Learn Section -->
         <div class="mb-12">
             <div class="card variant-ghost-surface p-6">
-                <h2 class="text-2xl font-bold mb-4 text-center text-surface-900">What You'll Learn 🎯</h2>
+                <h2 class="text-2xl font-bold mb-4 text-center text-surface-900">What You'll Learn </h2>
                 <div class="grid md:grid-cols-3 gap-4 text-surface-800">
                     <div class="text-center">
-                        <div class="text-3xl mb-2">🖱️</div>
+                        <div class="text-3xl mb-2"></div>
                         <h3 class="font-semibold mb-1">Mouse Events</h3>
                         <p class="text-sm">Track clicks, moves, and hovers</p>
                     </div>
                     <div class="text-center">
-                        <div class="text-3xl mb-2">⌨️</div>
+                        <div class="text-3xl mb-2">⌨</div>
                         <h3 class="font-semibold mb-1">Keyboard Events</h3>
                         <p class="text-sm">Capture key presses and shortcuts</p>
                     </div>
                     <div class="text-center">
-                        <div class="text-3xl mb-2">🎯</div>
+                        <div class="text-3xl mb-2"></div>
                         <h3 class="font-semibold mb-1">Custom Events</h3>
                         <p class="text-sm">Pass events between components</p>
                     </div>
@@ -67,7 +67,7 @@
             <div class="bg-surface-50/80 backdrop-blur rounded-3xl p-8 border border-surface-300/20 shadow-xl">
                 <div class="mb-6">
                     <h2 class="text-2xl font-bold text-surface-900">
-                        <span class="text-3xl mr-2">🖱️</span>
+                        <span class="text-3xl mr-2"></span>
                         Mouse Movement Tracking
                     </h2>
                     <p class="text-surface-700 mt-2">
@@ -102,7 +102,7 @@
             <div class="bg-surface-50/80 backdrop-blur rounded-3xl p-8 border border-surface-300/20 shadow-xl">
                 <div class="mb-6">
                     <h2 class="text-2xl font-bold text-surface-900">
-                        <span class="text-3xl mr-2">👆</span>
+                        <span class="text-3xl mr-2"></span>
                         Click Events & Custom Components
                     </h2>
                     <p class="text-surface-700 mt-2">
@@ -117,7 +117,7 @@
                                 class="btn variant-filled-primary btn-lg !text-surface-700 mb-4"
                                 onclick={handleClick}
                             >
-                                🎯 Click Me!
+                                 Click Me!
                             </button>
                             <div class="bg-gradient-to-br from-primary-50 to-secondary-50 rounded-xl p-6">
                                 <p class="text-3xl font-bold text-primary-600">
@@ -153,7 +153,7 @@
             <div class="bg-surface-50/80 backdrop-blur rounded-3xl p-8 border border-surface-300/20 shadow-xl">
                 <div class="mb-6">
                     <h2 class="text-2xl font-bold text-surface-900">
-                        <span class="text-3xl mr-2">⌨️</span>
+                        <span class="text-3xl mr-2">⌨</span>
                         Keyboard Events
                     </h2>
                     <p class="text-surface-700 mt-2">
@@ -170,7 +170,7 @@
                             tabindex="0"
                         >
                             <h3 class="text-lg font-bold text-surface-900 mb-3 text-center">
-                                🎯 Div Element
+                                 Div Element
                             </h3>
                             <p class="text-sm text-surface-700 text-center mb-4">
                                 Click here and press any key
@@ -189,7 +189,7 @@
                         <!-- Input Keyboard -->
                         <div class="bg-secondary-50 rounded-xl p-6 border-2 border-secondary-300">
                             <h3 class="text-lg font-bold text-surface-900 mb-3 text-center">
-                                📝 Input Element
+                                 Input Element
                             </h3>
                             <p class="text-sm text-surface-700 text-center mb-4">
                                 Type in the input field
@@ -216,32 +216,32 @@
             <!-- Key Takeaways -->
             <div class="card variant-ghost-surface p-8">
                 <h2 class="text-2xl font-bold mb-6 text-center text-surface-900">
-                    Key Takeaways 💡
+                    Key Takeaways 
                 </h2>
                 <div class="grid md:grid-cols-2 gap-4 text-surface-800">
                     <div class="flex gap-3">
-                        <span class="text-2xl">✅</span>
+                        <span class="text-2xl"></span>
                         <div>
                             <h3 class="font-semibold mb-1">Inline Handlers</h3>
                             <p class="text-sm">Use <code class="code">onclick={`{}`}</code> for simple actions</p>
                         </div>
                     </div>
                     <div class="flex gap-3">
-                        <span class="text-2xl">✅</span>
+                        <span class="text-2xl"></span>
                         <div>
                             <h3 class="font-semibold mb-1">Function Handlers</h3>
                             <p class="text-sm">Pass functions like <code class="code">onclick={`{handleClick}`}</code></p>
                         </div>
                     </div>
                     <div class="flex gap-3">
-                        <span class="text-2xl">✅</span>
+                        <span class="text-2xl"></span>
                         <div>
                             <h3 class="font-semibold mb-1">Event Object</h3>
                             <p class="text-sm">Access event data with <code class="code">(e) => e.key</code></p>
                         </div>
                     </div>
                     <div class="flex gap-3">
-                        <span class="text-2xl">✅</span>
+                        <span class="text-2xl"></span>
                         <div>
                             <h3 class="font-semibold mb-1">Component Events</h3>
                             <p class="text-sm">Pass event handlers as props to child components</p>

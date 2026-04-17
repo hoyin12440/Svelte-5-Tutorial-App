@@ -28,20 +28,20 @@
         <!-- What You'll Learn Section -->
         <div class="mb-12">
             <div class="card variant-ghost-surface p-6">
-                <h2 class="text-2xl font-bold mb-4 text-center text-surface-900">What You'll Learn 🎯</h2>
+                <h2 class="text-2xl font-bold mb-4 text-center text-surface-900">What You'll Learn </h2>
                 <div class="grid md:grid-cols-3 gap-4 text-surface-800">
                     <div class="text-center">
-                        <div class="text-3xl mb-2">📝</div>
+                        <div class="text-3xl mb-2"></div>
                         <h3 class="font-semibold mb-1">Text Inputs</h3>
                         <p class="text-sm">Bind text and textarea values</p>
                     </div>
                     <div class="text-center">
-                        <div class="text-3xl mb-2">🔘</div>
+                        <div class="text-3xl mb-2"></div>
                         <h3 class="font-semibold mb-1">Form Controls</h3>
                         <p class="text-sm">Radio buttons, checkboxes, selects</p>
                     </div>
                     <div class="text-center">
-                        <div class="text-3xl mb-2">🔄</div>
+                        <div class="text-3xl mb-2"></div>
                         <h3 class="font-semibold mb-1">Two-Way Binding</h3>
                         <p class="text-sm">Automatic sync between UI and state</p>
                     </div>
@@ -55,7 +55,7 @@
             <div class="bg-surface-50/80 backdrop-blur rounded-3xl p-8 border border-surface-300/20 shadow-xl">
                 <div class="mb-6">
                     <h2 class="text-2xl font-bold text-surface-900">
-                        <span class="text-3xl mr-2">📝</span>
+                        <span class="text-3xl mr-2"></span>
                         Text Input Binding
                     </h2>
                     <p class="text-surface-700 mt-2">
@@ -86,7 +86,7 @@
             <div class="bg-surface-50/80 backdrop-blur rounded-3xl p-8 border border-surface-300/20 shadow-xl">
                 <div class="mb-6">
                     <h2 class="text-2xl font-bold text-surface-900">
-                        <span class="text-3xl mr-2">📄</span>
+                        <span class="text-3xl mr-2"></span>
                         Textarea Binding with Markdown
                     </h2>
                     <p class="text-surface-700 mt-2">
@@ -117,7 +117,7 @@
             <div class="bg-surface-50/80 backdrop-blur rounded-3xl p-8 border border-surface-300/20 shadow-xl">
                 <div class="mb-6">
                     <h2 class="text-2xl font-bold text-surface-900">
-                        <span class="text-3xl mr-2">🎚️</span>
+                        <span class="text-3xl mr-2"></span>
                         Number & Range Binding
                     </h2>
                     <p class="text-surface-700 mt-2">
@@ -156,7 +156,7 @@
             <div class="bg-surface-50/80 backdrop-blur rounded-3xl p-8 border border-surface-300/20 shadow-xl">
                 <div class="mb-6">
                     <h2 class="text-2xl font-bold text-surface-900">
-                        <span class="text-3xl mr-2">🍦</span>
+                        <span class="text-3xl mr-2"></span>
                         Ice Cream Selection Form
                     </h2>
                     <p class="text-surface-700 mt-2">
@@ -204,11 +204,11 @@
                         <!-- Validation Messages -->
                         {#if flavors.length === 0}
                             <div class="bg-error-50 border border-error-300 rounded-lg p-4">
-                                <p class="text-error-700 font-semibold">⚠️ You must select at least one flavor!</p>
+                                <p class="text-error-700 font-semibold"> You must select at least one flavor!</p>
                             </div>
                         {:else if flavors.length > scoops}
                             <div class="bg-warning-50 border border-warning-300 rounded-lg p-4">
-                                <p class="text-warning-700 font-semibold">⚠️ You can only select {scoops} flavor{scoops > 1 ? 's' : ''}!</p>
+                                <p class="text-warning-700 font-semibold"> You can only select {scoops} flavor{scoops > 1 ? 's' : ''}!</p>
                             </div>
                         {/if}
 
@@ -238,7 +238,7 @@
             <div class="bg-surface-50/80 backdrop-blur rounded-3xl p-8 border border-surface-300/20 shadow-xl">
                 <div class="mb-6">
                     <h2 class="text-2xl font-bold text-surface-900">
-                        <span class="text-3xl mr-2">🔒</span>
+                        <span class="text-3xl mr-2"></span>
                         Component Binding Example
                     </h2>
                 </div>
@@ -250,32 +250,32 @@
             <!-- Key Takeaways -->
             <div class="card variant-ghost-surface p-8">
                 <h2 class="text-2xl font-bold mb-6 text-center text-surface-900">
-                    Key Takeaways 💡
+                    Key Takeaways 
                 </h2>
                 <div class="grid md:grid-cols-2 gap-4 text-surface-800">
                     <div class="flex gap-3">
-                        <span class="text-2xl">✅</span>
+                        <span class="text-2xl"></span>
                         <div>
                             <h3 class="font-semibold mb-1">Two-Way Binding</h3>
                             <p class="text-sm">Use <code class="code">bind:value</code> for automatic synchronization</p>
                         </div>
                     </div>
                     <div class="flex gap-3">
-                        <span class="text-2xl">✅</span>
+                        <span class="text-2xl"></span>
                         <div>
                             <h3 class="font-semibold mb-1">Group Binding</h3>
                             <p class="text-sm">Use <code class="code">bind:group</code> for radio/checkbox groups</p>
                         </div>
                     </div>
                     <div class="flex gap-3">
-                        <span class="text-2xl">✅</span>
+                        <span class="text-2xl"></span>
                         <div>
                             <h3 class="font-semibold mb-1">Bind:checked</h3>
                             <p class="text-sm">Single checkbox state</p>
                         </div>
                     </div>
                     <div class="flex gap-3">
-                        <span class="text-2xl">✅</span>
+                        <span class="text-2xl"></span>
                         <div>
                             <h3 class="font-semibold mb-1">Bind:value</h3>
                             <p class="text-sm">Single checkbox state</p>

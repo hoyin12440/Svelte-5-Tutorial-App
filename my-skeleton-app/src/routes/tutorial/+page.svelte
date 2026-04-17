@@ -7,13 +7,13 @@
         <!-- Tutorial Cards Grid -->
         <div class="max-w-6xl mx-auto">
             <h2 class="text-3xl font-bold text-center mb-12 text-surface-900">
-                Choose Your Learning Path 🎯
+                Choose Your Learning Path 
             </h2>
             
             <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
                 <!-- Reactivity Card -->
                 <a href="/tutorial/reactivity" class="tutorial-card group">
-                    <div class="text-4xl mb-4">⚡</div>
+                    <div class="text-4xl mb-4"></div>
                     <h3 class="text-xl font-bold mb-2 text-surface-900">Reactivity</h3>
                     <p class="text-surface-700 text-sm mb-4">Master <code class="code">$state</code>, <code class="code">$derived</code>, and <code class="code">$effect</code></p>
                     <div class="mt-auto">
@@ -23,7 +23,7 @@
 
                 <!-- Props Card -->
                 <a href="/tutorial/props" class="tutorial-card group">
-                    <div class="text-4xl mb-4">📦</div>
+                    <div class="text-4xl mb-4"></div>
                     <h3 class="text-xl font-bold mb-2 text-surface-900">Props</h3>
                     <p class="text-surface-700 text-sm mb-4">Modern component props with <code class="code">$props()</code></p>
                     <div class="mt-auto">
@@ -33,7 +33,7 @@
 
                 <!-- Logic Card -->
                 <a href="/tutorial/logic" class="tutorial-card group">
-                    <div class="text-4xl mb-4">🔀</div>
+                    <div class="text-4xl mb-4"></div>
                     <h3 class="text-xl font-bold mb-2 text-surface-900">Logic</h3>
                     <p class="text-surface-700 text-sm mb-4">Control flow with <code class="code">{'{#if}'}</code> and <code class="code">{'{#each}'}</code></p>
                     <div class="mt-auto">
@@ -43,7 +43,7 @@
 
                 <!-- Events Card -->
                 <a href="/tutorial/events" class="tutorial-card group">
-                    <div class="text-4xl mb-4">🖱️</div>
+                    <div class="text-4xl mb-4"></div>
                     <h3 class="text-xl font-bold mb-2 text-surface-900">Events</h3>
                     <p class="text-surface-700 text-sm mb-4">Handle user interactions and custom events</p>
                     <div class="mt-auto">
@@ -53,7 +53,7 @@
 
                 <!-- Bindings Card -->
                 <a href="/tutorial/bindings" class="tutorial-card group">
-                    <div class="text-4xl mb-4">🔗</div>
+                    <div class="text-4xl mb-4"></div>
                     <h3 class="text-xl font-bold mb-2 text-surface-900">Bindings</h3>
                     <p class="text-surface-700 text-sm mb-4">Two-way data binding with forms</p>
                     <div class="mt-auto">
@@ -63,7 +63,7 @@
 
                 <!-- Classes & Styles Card -->
                 <a href="/tutorial/classes-styles" class="tutorial-card group">
-                    <div class="text-4xl mb-4">💅</div>
+                    <div class="text-4xl mb-4"></div>
                     <h3 class="text-xl font-bold mb-2 text-surface-900">Classes & Styles</h3>
                     <p class="text-surface-700 text-sm mb-4">Dynamic styling and CSS bindings</p>
                     <div class="mt-auto">
@@ -73,7 +73,7 @@
 
                 <!-- Motion Card -->
                 <a href="/tutorial/motion" class="tutorial-card group">
-                    <div class="text-4xl mb-4">🎬</div>
+                    <div class="text-4xl mb-4"></div>
                     <h3 class="text-xl font-bold mb-2 text-surface-900">Motion</h3>
                     <p class="text-surface-700 text-sm mb-4">Transitions, animations, and effects</p>
                     <div class="mt-auto">
@@ -83,7 +83,7 @@
 
                 <!-- Pokemon Card -->
                 <a href="/tutorial/pokemon" class="tutorial-card group">
-                    <div class="text-4xl mb-4">🎮</div>
+                    <div class="text-4xl mb-4"></div>
                     <h3 class="text-xl font-bold mb-2 text-surface-900">Pokédex</h3>
                     <p class="text-surface-700 text-sm mb-4">API fetching, routing, and data visualization</p>
                     <div class="mt-auto">
@@ -97,12 +97,12 @@
         <div class="mt-20 max-w-4xl mx-auto">
             <div class="bg-surface-50/50 backdrop-blur rounded-3xl p-8 border border-surface-300/20 shadow-xl">
                 <h2 class="text-2xl font-bold text-center mb-6 text-surface-900">
-                    💡 Why These Tutorials?
+                     Why These Tutorials?
                 </h2>
                 
                 <div class="grid md:grid-cols-2 gap-6 text-surface-800">
                     <div class="flex items-start gap-3">
-                        <span class="text-2xl">🎯</span>
+                        <span class="text-2xl"></span>
                         <div>
                             <h3 class="font-semibold mb-1">Hands-On Learning</h3>
                             <p class="text-sm">Interactive examples you can modify and experiment with in real-time</p>
@@ -110,7 +110,7 @@
                     </div>
                     
                     <div class="flex items-start gap-3">
-                        <span class="text-2xl">📚</span>
+                        <span class="text-2xl"></span>
                         <div>
                             <h3 class="font-semibold mb-1">Progressive Difficulty</h3>
                             <p class="text-sm">Start with basics and advance to complex real-world applications</p>
@@ -118,7 +118,7 @@
                     </div>
                     
                     <div class="flex items-start gap-3">
-                        <span class="text-2xl">⚡</span>
+                        <span class="text-2xl"></span>
                         <div>
                             <h3 class="font-semibold mb-1">Modern Svelte 5</h3>
                             <p class="text-sm">Learn the latest features including the revolutionary runes system</p>
@@ -126,7 +126,7 @@
                     </div>
                     
                     <div class="flex items-start gap-3">
-                        <span class="text-2xl">🎨</span>
+                        <span class="text-2xl"></span>
                         <div>
                             <h3 class="font-semibold mb-1">Beautiful UI</h3>
                             <p class="text-sm">Built with Skeleton UI and TailwindCSS for professional designs</p>

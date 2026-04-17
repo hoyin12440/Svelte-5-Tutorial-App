@@ -37,15 +37,15 @@
         <!-- What You'll Learn Section -->
         <div class="mb-12">
             <div class="card variant-ghost-surface p-6">
-                <h2 class="text-2xl font-bold mb-4 text-center text-surface-900">What You'll Learn 🎯</h2>
+                <h2 class="text-2xl font-bold mb-4 text-center text-surface-900">What You'll Learn </h2>
                 <div class="grid md:grid-cols-3 gap-4 text-surface-800">
                     <div class="text-center">
-                        <div class="text-3xl mb-2">🔀</div>
+                        <div class="text-3xl mb-2"></div>
                         <h3 class="font-semibold mb-1">Conditionals</h3>
                         <p class="text-sm">Show/hide content with <code class="code">{`{#if}`}</code></p>
                     </div>
                     <div class="text-center">
-                        <div class="text-3xl mb-2">🔄</div>
+                        <div class="text-3xl mb-2"></div>
                         <h3 class="font-semibold mb-1">Loops</h3>
                         <p class="text-sm">Iterate with <code class="code">{`{#each}`}</code></p>
                     </div>
@@ -64,7 +64,7 @@
             <div class="bg-surface-50/80 backdrop-blur rounded-3xl p-8 border border-surface-300/20 shadow-xl">
                 <div class="mb-6">
                     <h2 class="text-2xl font-bold text-surface-900">
-                        <span class="text-3xl mr-2">🔀</span>
+                        <span class="text-3xl mr-2"></span>
                         Conditional Rendering with <code class="code">{`{#if}`}</code>
                     </h2>
                     <p class="text-surface-700 mt-2">
@@ -79,13 +79,13 @@
                         
                         <div class="bg-gradient-to-br from-primary-50 to-secondary-50 rounded-xl p-6 min-h-[80px] flex items-center justify-center">
                             {#if counter.count === 0}
-                                <p class="text-surface-700">👆 Click the button to start counting!</p>
+                                <p class="text-surface-700"> Click the button to start counting!</p>
                             {:else if counter.count < 10}
                                 <p class="text-primary-700 font-semibold">Keep going! ({counter.count}/10)</p>
                             {:else if counter.count === 10}
-                                <p class="text-secondary-700 font-semibold text-xl">🎉 You reached 10!</p>
+                                <p class="text-secondary-700 font-semibold text-xl"> You reached 10!</p>
                             {:else}
-                                <p class="text-tertiary-700 font-semibold text-xl">✨ {counter.count} is greater than 10!</p>
+                                <p class="text-tertiary-700 font-semibold text-xl"> {counter.count} is greater than 10!</p>
                             {/if}
                         </div>
                     </div>
@@ -96,7 +96,7 @@
             <div class="bg-surface-50/80 backdrop-blur rounded-3xl p-8 border border-surface-300/20 shadow-xl">
                 <div class="mb-6">
                     <h2 class="text-2xl font-bold text-surface-900">
-                        <span class="text-3xl mr-2">🔄</span>
+                        <span class="text-3xl mr-2"></span>
                         Loop Through Data with <code class="code">{`{#each}`}</code>
                     </h2>
                     <p class="text-surface-700 mt-2">
@@ -108,7 +108,7 @@
                         <!-- Toggle Switch -->
                         <div class="flex items-center justify-center gap-4 mb-6">
                             <span class="text-surface-900 font-semibold">
-                                {visibleState ? '👁️ Visible' : '🙈 Hidden'}
+                                {visibleState ? ' Visible' : ' Hidden'}
                             </span>
                             <Switch 
                                 name="avatarsSwitch" 
@@ -140,7 +140,7 @@
                             </div>
                         {:else}
                             <div class="bg-gradient-to-br from-primary-50 to-secondary-50 rounded-xl p-6 text-center py-12">
-                                <div class="text-6xl mb-4">🙈</div>
+                                <div class="text-6xl mb-4"></div>
                                 <p class="text-surface-700 text-lg">
                                     Toggle the switch to see avatars
                                 </p>
@@ -167,7 +167,7 @@
                             class="btn variant-filled-primary btn-lg !text-surface-700"
                             onclick={reloadPromise}
                         >
-                            🎲 Get Random Number
+                             Get Random Number
                         </button>
 
                         <div class="bg-gradient-to-br from-primary-50 to-secondary-50 rounded-xl p-6 min-h-[120px] flex items-center justify-center">
@@ -192,7 +192,7 @@
                                 </div>
                             {:catch error}
                                 <div class="flex flex-col items-center gap-2">
-                                    <div class="text-4xl">❌</div>
+                                    <div class="text-4xl"></div>
                                     <p class="text-error-700">Error: {error.message}</p>
                                 </div>
                             {/await}
@@ -204,32 +204,32 @@
             <!-- Key Takeaways -->
             <div class="card variant-ghost-surface p-8">
                 <h2 class="text-2xl font-bold mb-6 text-center text-surface-900">
-                    Key Takeaways 💡
+                    Key Takeaways 
                 </h2>
                 <div class="grid md:grid-cols-2 gap-4 text-surface-800">
                     <div class="flex gap-3">
-                        <span class="text-2xl">✅</span>
+                        <span class="text-2xl"></span>
                         <div>
                             <h3 class="font-semibold mb-1">If/Else Blocks</h3>
                             <p class="text-sm">Use <code class="code">{`{#if}`}</code>, <code class="code">{`:else if}`}</code>, and <code class="code">{`:else}`}</code> for conditions</p>
                         </div>
                     </div>
                     <div class="flex gap-3">
-                        <span class="text-2xl">✅</span>
+                        <span class="text-2xl"></span>
                         <div>
                             <h3 class="font-semibold mb-1">Each Loops</h3>
                             <p class="text-sm">Iterate arrays with <code class="code">{`{#each items as item}`}</code></p>
                         </div>
                     </div>
                     <div class="flex gap-3">
-                        <span class="text-2xl">✅</span>
+                        <span class="text-2xl"></span>
                         <div>
                             <h3 class="font-semibold mb-1">Await Blocks</h3>
                             <p class="text-sm">Handle loading, success, and error states elegantly</p>
                         </div>
                     </div>
                     <div class="flex gap-3">
-                        <span class="text-2xl">✅</span>
+                        <span class="text-2xl"></span>
                         <div>
                             <h3 class="font-semibold mb-1">Reactive Logic</h3>
                             <p class="text-sm">All logic blocks update automatically with state changes</p>

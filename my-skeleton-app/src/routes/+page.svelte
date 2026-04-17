@@ -22,20 +22,20 @@
 				Interactive tutorials, beautiful UI components, and real-time examples.
 			</p>				<!-- Feature Badges -->
 				<div class="flex flex-wrap justify-center gap-3 mb-12">
-					<span class="badge text-surface-900">🚀 SvelteKit</span>
-					<span class="badge text-surface-900">⚡ Svelte 5 Runes</span>
-					<span class="badge text-surface-900">🎨 Skeleton UI</span>
-					<span class="badge text-surface-900">💨 TailwindCSS</span>
-					<span class="badge text-surface-900">📱 Responsive</span>
+					<span class="badge text-surface-900"> SvelteKit</span>
+					<span class="badge text-surface-900"> Svelte 5 Runes</span>
+					<span class="badge text-surface-900"> Skeleton UI</span>
+					<span class="badge text-surface-900"> TailwindCSS</span>
+					<span class="badge text-surface-900"> Responsive</span>
 				</div>
 
 				<!-- Action Buttons -->
 				<div class="flex flex-col sm:flex-row gap-4 justify-center mb-16">
 					<a href="/tutorial" class="btn btn-lg variant-filled-primary !text-surface-900">
-						🚀 Start Learning
+						 Start Learning
 					</a>
 					<a href="https://github.com/hoyin12440/DWDD3770" target="_blank" class="btn btn-lg variant-ghost-surface !text-surface-900">
-						📋 View Source
+						 View Source
 					</a>
 				</div>
 			</div>
@@ -45,7 +45,7 @@
 		<div class="pb-20">
 			<div class="max-w-2xl mx-auto text-center">
 				<h2 class="text-2xl font-bold mb-6 text-surface-900">
-					Authentication Demo 🔐
+					Authentication Demo 
 				</h2>
 				
 			<div class="bg-surface-50/50 backdrop-blur rounded-2xl p-6 border border-surface-300/20">
@@ -53,13 +53,13 @@
 					Test the authentication system with Kinde Auth
 				</p>					<div class="flex flex-wrap justify-center gap-3">
 						<a href="/api/auth/login" class="btn variant-filled-primary !text-surface-900">
-							🚪 Login
+							 Login
 						</a>
 						<a href="/api/auth/register" class="btn variant-filled-secondary !text-surface-900">
-							📝 Register
+							 Register
 						</a>
 						<a href="/api/auth/logout" class="btn variant-ghost-surface !text-surface-900">
-							🚪 Logout
+							 Logout
 						</a>
 					</div>
 				</div>
@@ -72,7 +72,7 @@
 		<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8">
 			<div class="text-center">
 				<p class="text-surface-800 mb-2">
-					Built with ❤️ using Svelte 5 & SvelteKit
+					Built with  using Svelte 5 & SvelteKit
 				</p>
 				<p class="text-sm text-surface-700">
 					Visit <a href="https://svelte.dev/docs/kit" class="underline hover:text-primary-600 transition-colors">svelte.dev/docs/kit</a> 

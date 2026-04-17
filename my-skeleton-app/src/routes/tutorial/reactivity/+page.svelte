@@ -33,7 +33,7 @@
         <div class="text-center mb-12">
             <h1 class="text-4xl md:text-5xl font-extrabold text-surface-900 mb-4">
                 <span class="bg-gradient-to-r from-primary-600 via-secondary-600 to-tertiary-600 bg-clip-text text-transparent">
-                    ⚡ Reactivity in Svelte 5
+                     Reactivity in Svelte 5
                 </span>
             </h1>
             <p class="text-lg text-surface-800 max-w-2xl mx-auto">
@@ -44,20 +44,20 @@
         <!-- What You'll Learn Section -->
         <div class="mb-12 max-w-4xl mx-auto">
             <div class="card variant-ghost-surface p-6">
-                <h2 class="text-2xl font-bold mb-4 text-center text-surface-900">What You'll Learn 🎯</h2>
+                <h2 class="text-2xl font-bold mb-4 text-center text-surface-900">What You'll Learn </h2>
                 <div class="grid md:grid-cols-3 gap-4 text-surface-800">
                     <div class="text-center">
-                        <div class="text-3xl mb-2">💾</div>
+                        <div class="text-3xl mb-2"></div>
                         <h3 class="font-semibold mb-1"><code class="code">$state</code></h3>
                         <p class="text-sm">Reactive variables that trigger UI updates</p>
                     </div>
                     <div class="text-center">
-                        <div class="text-3xl mb-2">🔄</div>
+                        <div class="text-3xl mb-2"></div>
                         <h3 class="font-semibold mb-1"><code class="code">$derived</code></h3>
                         <p class="text-sm">Computed values from other reactive state</p>
                     </div>
                     <div class="text-center">
-                        <div class="text-3xl mb-2">⚡</div>
+                        <div class="text-3xl mb-2"></div>
                         <h3 class="font-semibold mb-1"><code class="code">$effect</code></h3>
                         <p class="text-sm">Side effects when state changes</p>
                     </div>
@@ -71,7 +71,7 @@
             <div class="demo-card">
                 <div class="demo-header">
                     <h2 class="text-2xl font-bold text-surface-900">
-                        <span class="demo-icon">💾</span>
+                        <span class="demo-icon"></span>
                         Global State with <code class="code">$state</code>
                     </h2>
                     <p class="text-surface-700 mt-2">
@@ -92,7 +92,7 @@
             <div class="demo-card">
                 <div class="demo-header">
                     <h2 class="text-2xl font-bold text-surface-900">
-                        <span class="demo-icon">🔄</span>
+                        <span class="demo-icon"></span>
                         Derived Values with <code class="code">$derived</code>
                     </h2>
                     <p class="text-surface-700 mt-2">
@@ -105,7 +105,7 @@
                             class="btn variant-filled-primary btn-lg mb-6 !text-black" 
                             onclick={addNumber}
                         >
-                            ➕ Add a Number
+                             Add a Number
                         </button>
                         <div class="result-display">
                             <div class="text-3xl font-bold text-surface-900">
@@ -120,7 +120,7 @@
             <div class="demo-card">
                 <div class="demo-header">
                     <h2 class="text-2xl font-bold text-surface-900">
-                        <span class="demo-icon">🖱️</span>
+                        <span class="demo-icon"></span>
                         Real-time Mouse Tracking
                     </h2>
                     <p class="text-surface-700 mt-2">
@@ -133,7 +133,7 @@
                         {onpointermove}
                     >
                         <div class="tracking-display">
-                            <div class="text-6xl mb-4">🎯</div>
+                            <div class="text-6xl mb-4"></div>
                             <p class="text-2xl font-bold">
                                 X: {Math.round(m.x)} | Y: {Math.round(m.y)}
                             </p>
@@ -146,7 +146,7 @@
             <div class="demo-card">
                 <div class="demo-header">
                     <h2 class="text-2xl font-bold text-surface-900">
-                        <span class="demo-icon">⏱️</span>
+                        <span class="demo-icon">⏱</span>
                         Side Effects with <code class="code">$effect</code>
                     </h2>
                     <p class="text-surface-700 mt-2">
@@ -156,7 +156,7 @@
                 <div class="demo-content">
                     <div class="text-center">
                         <div class="timer-display">
-                            <div class="text-6xl mb-2">⏱️</div>
+                            <div class="text-6xl mb-2">⏱</div>
                             <div class="text-5xl font-bold text-primary-600 mb-6">
                                 {elapsed}s
                             </div>
@@ -166,19 +166,19 @@
                                 class="btn variant-filled-secondary !text-black" 
                                 onclick={() => interval /= 2}
                             >
-                                ⚡ Speed Up
+                                 Speed Up
                             </button>
                             <button 
                                 class="btn variant-filled-warning !text-black" 
                                 onclick={() => interval *= 2}
                             >
-                                🐌 Slow Down
+                                 Slow Down
                             </button>
                             <button 
                                 class="btn variant-ghost-surface !text-surface-900" 
                                 onclick={() => elapsed = 0}
                             >
-                                🔄 Reset
+                                 Reset
                             </button>
                         </div>
                         <p class="text-sm text-surface-700 mt-4">
@@ -193,29 +193,29 @@
         <div class="mt-16 max-w-4xl mx-auto">
             <div class="bg-surface-50/50 backdrop-blur rounded-3xl p-8 border border-surface-300/20 shadow-xl">
                 <h2 class="text-2xl font-bold text-center mb-6 text-surface-900">
-                    🎓 Key Takeaways
+                     Key Takeaways
                 </h2>
                 <div class="space-y-4 text-surface-800">
                     <div class="flex items-start gap-3">
-                        <span class="text-2xl">✅</span>
+                        <span class="text-2xl"></span>
                         <div>
                             <strong>$state</strong> creates reactive variables that automatically update the UI when changed
                         </div>
                     </div>
                     <div class="flex items-start gap-3">
-                        <span class="text-2xl">✅</span>
+                        <span class="text-2xl"></span>
                         <div>
                             <strong>$derived</strong> computes values based on other reactive state without manual recalculation
                         </div>
                     </div>
                     <div class="flex items-start gap-3">
-                        <span class="text-2xl">✅</span>
+                        <span class="text-2xl"></span>
                         <div>
                             <strong>$effect</strong> runs side effects when dependencies change and handles cleanup automatically
                         </div>
                     </div>
                     <div class="flex items-start gap-3">
-                        <span class="text-2xl">✅</span>
+                        <span class="text-2xl"></span>
                         <div>
                             Global state can be shared across components using <strong>globalState.svelte.ts</strong>
                         </div>

@@ -39,7 +39,7 @@
         <!-- Logo/Brand -->
         <a href="/" class="flex items-center gap-3 group">
             <div class="relative">
-                <span class="text-2xl transition-transform duration-300 group-hover:scale-110">🎨</span>
+                <span class="text-2xl transition-transform duration-300 group-hover:scale-110"></span>
                 <div class="absolute -inset-1 bg-gradient-to-r from-primary-500 to-secondary-500 rounded-full opacity-0 group-hover:opacity-20 transition-opacity duration-300"></div>
             </div>
             <span class="bg-gradient-to-r from-primary-600 via-secondary-600 to-tertiary-600 bg-clip-text text-xl font-bold text-transparent">
@@ -58,7 +58,6 @@
             <a href="/tutorial/bindings" class="nav-link-modern">Bindings</a>
             <a href="/tutorial/classes-styles" class="nav-link-modern">Styles</a>
             <a href="/tutorial/motion" class="nav-link-modern">Motion</a>
-            <a href="/tutorial/pokemon" class="nav-link-modern">Pokédex</a>
         </div>
 
         <!-- Auth UI -->
@@ -80,7 +79,7 @@
                         {:else}
                             <!-- Fallback avatar -->
                             <div class="flex h-9 w-9 items-center justify-center rounded-full border-2 border-primary-300/50 bg-gradient-to-br from-primary-500 to-secondary-500 text-sm font-bold text-white shadow-lg transition-all duration-300 group-hover:border-primary-400 group-hover:shadow-primary-200">
-                                {authState.user?.given_name?.[0]?.toUpperCase() || '👤'}
+                                {authState.user?.given_name?.[0]?.toUpperCase() || ''}
                             </div>
                         {/if}
                     </button>
@@ -100,7 +99,7 @@
                                             />
                                         {:else}
                                             <div class="flex h-10 w-10 items-center justify-center rounded-full bg-gradient-to-br from-primary-500 to-secondary-500 text-sm font-bold text-white">
-                                                {authState.user?.given_name?.[0]?.toUpperCase() || '👤'}
+                                                {authState.user?.given_name?.[0]?.toUpperCase() || ''}
                                             </div>
                                         {/if}
                                         <div>
@@ -122,7 +121,7 @@
                                         href="/api/auth/logout"
                                         class="flex items-center gap-3 rounded-lg px-3 py-2 text-sm text-surface-700 transition-all duration-200 hover:bg-error-50 hover:text-error-600"
                                     >
-                                        <span class="text-base">🚪</span>
+                                        <span class="text-base"></span>
                                         <span>Sign Out</span>
                                     </a>
                                 </div>
@@ -137,13 +136,13 @@
                         href="/api/auth/login"
                         class="btn variant-ghost-primary btn-sm hover:variant-filled-primary transition-all duration-200"
                     >
-                        🔐 Login
+                         Login
                     </a>
                     <a
                         href="/api/auth/register"
                         class="btn variant-filled-primary btn-sm hover:scale-105 transition-all duration-200"
                     >
-                        ✨ Register
+                         Register
                     </a>
                 </div>
             {/if}

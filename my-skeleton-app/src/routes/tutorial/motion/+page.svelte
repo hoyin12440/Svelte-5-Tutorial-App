@@ -81,25 +81,25 @@
 		<!-- What You'll Learn Section -->
 		<div class="mb-12">
 			<div class="card variant-ghost-surface p-6">
-				<h2 class="text-2xl font-bold mb-4 text-center text-surface-900">What You'll Learn 🎯</h2>
+				<h2 class="text-2xl font-bold mb-4 text-center text-surface-900">What You'll Learn </h2>
 				<div class="grid md:grid-cols-4 gap-4 text-surface-800">
 					<div class="text-center">
-						<div class="text-3xl mb-2">✨</div>
+						<div class="text-3xl mb-2"></div>
 						<h3 class="font-semibold mb-1">Transitions</h3>
 						<p class="text-sm">fade, fly, slide effects</p>
 					</div>
 					<div class="text-center">
-						<div class="text-3xl mb-2">🔄</div>
+						<div class="text-3xl mb-2"></div>
 						<h3 class="font-semibold mb-1">Animations</h3>
 						<p class="text-sm">List animations with flip</p>
 					</div>
 					<div class="text-center">
-						<div class="text-3xl mb-2">📊</div>
+						<div class="text-3xl mb-2"></div>
 						<h3 class="font-semibold mb-1">Tweens</h3>
 						<p class="text-sm">Smooth value interpolation</p>
 					</div>
 					<div class="text-center">
-						<div class="text-3xl mb-2">🎯</div>
+						<div class="text-3xl mb-2"></div>
 						<h3 class="font-semibold mb-1">Springs</h3>
 						<p class="text-sm">Physics-based motion</p>
 					</div>
@@ -113,7 +113,7 @@
 			<div class="bg-surface-50/80 backdrop-blur rounded-3xl p-8 border border-surface-300/20 shadow-xl">
 				<div class="mb-6">
 					<h2 class="text-2xl font-bold text-surface-900">
-						<span class="text-3xl mr-2">✨</span>
+						<span class="text-3xl mr-2"></span>
 						Transitions: Fade & Fly
 					</h2>
 					<p class="text-surface-700 mt-2">
@@ -167,7 +167,7 @@
 			<div class="bg-surface-50/80 backdrop-blur rounded-3xl p-8 border border-surface-300/20 shadow-xl">
 				<div class="mb-6">
 					<h2 class="text-2xl font-bold text-surface-900">
-						<span class="text-3xl mr-2">🔄</span>
+						<span class="text-3xl mr-2"></span>
 						Animations: FLIP Technique
 					</h2>
 					<p class="text-surface-700 mt-2">
@@ -177,7 +177,7 @@
 				<div class="bg-white/50 rounded-2xl p-6">
 					<div class="flex flex-col items-center gap-4">
 						<button class="btn variant-filled-primary !text-surface-900 btn-lg" type="button" onclick={shuffle}>
-							🔀 Shuffle Todos
+							 Shuffle Todos
 						</button>
 						<ul class="w-full max-w-md space-y-2">
 							{#each todos as todo (todo.id)}
@@ -194,7 +194,7 @@
 			<div class="bg-surface-50/80 backdrop-blur rounded-3xl p-8 border border-surface-300/20 shadow-xl">
 				<div class="mb-6">
 					<h2 class="text-2xl font-bold text-surface-900">
-						<span class="text-3xl mr-2">⌨️</span>
+						<span class="text-3xl mr-2">⌨</span>
 						Custom Transitions & Events
 					</h2>
 					<p class="text-surface-700 mt-2">
@@ -241,7 +241,7 @@
 										onintroend={() => (status = 'intro ended')}
 										onoutroend={() => (status = 'outro ended')}
 									>
-										Flies in and out 🚀
+										Flies in and out 
 									</p>
 								{/if}
 							</div>
@@ -283,7 +283,7 @@
 			<div class="bg-surface-50/80 backdrop-blur rounded-3xl p-8 border border-surface-300/20 shadow-xl">
 				<div class="mb-6">
 					<h2 class="text-2xl font-bold text-surface-900">
-						<span class="text-3xl mr-2">📊</span>
+						<span class="text-3xl mr-2"></span>
 						Tweens & Springs
 					</h2>
 					<p class="text-surface-700 mt-2">
@@ -367,7 +367,7 @@
 			<!-- Key Takeaways -->
 			<div class="bg-gradient-to-br from-primary-100 to-secondary-100 rounded-3xl p-8 border-2 border-primary-300 shadow-xl">
 				<h2 class="text-2xl font-bold text-surface-900 mb-4">
-					<span class="text-3xl mr-2">🎯</span>
+					<span class="text-3xl mr-2"></span>
 					Key Takeaways
 				</h2>
 				<ul class="space-y-3 text-surface-800">

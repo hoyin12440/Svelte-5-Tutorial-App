@@ -22,20 +22,20 @@
         <!-- What You'll Learn Section -->
         <div class="mb-12">
             <div class="card variant-ghost-surface p-6">
-                <h2 class="text-2xl font-bold mb-4 text-center text-surface-900">What You'll Learn 🎯</h2>
+                <h2 class="text-2xl font-bold mb-4 text-center text-surface-900">What You'll Learn </h2>
                 <div class="grid md:grid-cols-3 gap-4 text-surface-800">
                     <div class="text-center">
-                        <div class="text-3xl mb-2">🎨</div>
+                        <div class="text-3xl mb-2"></div>
                         <h3 class="font-semibold mb-1">Class Directive</h3>
                         <p class="text-sm">Toggle classes conditionally with <code class="code">class:</code></p>
                     </div>
                     <div class="text-center">
-                        <div class="text-3xl mb-2">✨</div>
+                        <div class="text-3xl mb-2"></div>
                         <h3 class="font-semibold mb-1">Style Directive</h3>
                         <p class="text-sm">Apply inline styles dynamically with <code class="code">style:</code></p>
                     </div>
                     <div class="text-center">
-                        <div class="text-3xl mb-2">🔄</div>
+                        <div class="text-3xl mb-2"></div>
                         <h3 class="font-semibold mb-1">Transitions</h3>
                         <p class="text-sm">Smooth animations with CSS transitions</p>
                     </div>
@@ -49,7 +49,7 @@
             <div class="bg-surface-50/80 backdrop-blur rounded-3xl p-8 border border-surface-300/20 shadow-xl">
                 <div class="mb-6">
                     <h2 class="text-2xl font-bold text-surface-900">
-                        <span class="text-3xl mr-2">🃏</span>
+                        <span class="text-3xl mr-2"></span>
                         Conditional Classes with <code class="code">class:</code>
                     </h2>
                     <p class="text-surface-700 mt-2">
@@ -65,10 +65,10 @@
                             onclick={() => flipped = !flipped}
                         >
                             <div class="front absolute inset-0 [backface-visibility:hidden] flex items-center justify-center bg-white rounded-xl">
-                                <span class="symbol text-surface-900">♠</span>
+                                <span class="symbol text-surface-900"></span>
                             </div>
                             <div class="back absolute inset-0 [backface-visibility:hidden] [transform:rotateY(180deg)] flex items-center justify-center rounded-xl">
-                                <div class="pattern text-4xl">🎴</div>
+                                <div class="pattern text-4xl"></div>
                             </div>
                         </button>
                         <div class="bg-gradient-to-br from-primary-50 to-secondary-50 rounded-xl p-4">
@@ -84,7 +84,7 @@
             <div class="bg-surface-50/80 backdrop-blur rounded-3xl p-8 border border-surface-300/20 shadow-xl">
                 <div class="mb-6">
                     <h2 class="text-2xl font-bold text-surface-900">
-                        <span class="text-3xl mr-2">🔄</span>
+                        <span class="text-3xl mr-2"></span>
                         Dynamic Transform with <code class="code">style:</code>
                     </h2>
                     <p class="text-surface-700 mt-2">
@@ -132,7 +132,7 @@
             <div class="bg-surface-50/80 backdrop-blur rounded-3xl p-8 border border-surface-300/20 shadow-xl">
                 <div class="mb-6">
                     <h2 class="text-2xl font-bold text-surface-900">
-                        <span class="text-3xl mr-2">🎨</span>
+                        <span class="text-3xl mr-2"></span>
                         Dynamic Color with <code class="code">style:</code>
                     </h2>
                     <p class="text-surface-700 mt-2">
@@ -167,32 +167,32 @@
             <!-- Key Takeaways -->
             <div class="card variant-ghost-surface p-8">
                 <h2 class="text-2xl font-bold mb-6 text-center text-surface-900">
-                    Key Takeaways 💡
+                    Key Takeaways 
                 </h2>
                 <div class="grid md:grid-cols-2 gap-4 text-surface-800">
                     <div class="flex gap-3">
-                        <span class="text-2xl">✅</span>
+                        <span class="text-2xl"></span>
                         <div>
                             <h3 class="font-semibold mb-1">Class Directive</h3>
                             <p class="text-sm">Use <code class="code">class:name={`{condition}`}</code> to toggle classes</p>
                         </div>
                     </div>
                     <div class="flex gap-3">
-                        <span class="text-2xl">✅</span>
+                        <span class="text-2xl"></span>
                         <div>
                             <h3 class="font-semibold mb-1">Style Directive</h3>
                             <p class="text-sm">Use <code class="code">style:property={`{value}`}</code> for inline styles</p>
                         </div>
                     </div>
                     <div class="flex gap-3">
-                        <span class="text-2xl">✅</span>
+                        <span class="text-2xl"></span>
                         <div>
                             <h3 class="font-semibold mb-1">CSS Transitions</h3>
                             <p class="text-sm">Combine with CSS transitions for smooth animations</p>
                         </div>
                     </div>
                     <div class="flex gap-3">
-                        <span class="text-2xl">✅</span>
+                        <span class="text-2xl"></span>
                         <div>
                             <h3 class="font-semibold mb-1">Reactive Styling</h3>
                             <p class="text-sm">Styles update automatically when state changes</p>
