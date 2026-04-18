@@ -27,25 +27,25 @@
 </script>
 
 <!-- Reactivity Page with Modern Design -->
-<div class="min-h-screen bg-gradient-to-br from-primary-50 via-secondary-50 to-tertiary-50">
+<div class="min-h-screen bg-[#0c0916] text-white">
     <main class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16">
         <!-- Header Section -->
         <div class="text-center mb-12">
-            <h1 class="text-4xl md:text-5xl font-extrabold text-surface-900 mb-4">
-                <span class="bg-gradient-to-r from-primary-600 via-secondary-600 to-tertiary-600 bg-clip-text text-transparent">
+            <h1 class="text-4xl md:text-5xl font-extrabold text-white mb-4">
+                <span class="bg-gradient-to-r from-violet-400 via-purple-400 to-fuchsia-400 bg-clip-text text-transparent">
                      Reactivity in Svelte 5
                 </span>
             </h1>
-            <p class="text-lg text-surface-800 max-w-2xl mx-auto">
+            <p class="text-lg text-purple-200/70 max-w-2xl mx-auto">
                 Learn Svelte 5's revolutionary <strong>runes system</strong> for managing reactive state
             </p>
         </div>
 
         <!-- What You'll Learn Section -->
         <div class="mb-12 max-w-4xl mx-auto">
-            <div class="card variant-ghost-surface p-6">
-                <h2 class="text-2xl font-bold mb-4 text-center text-surface-900">What You'll Learn </h2>
-                <div class="grid md:grid-cols-3 gap-4 text-surface-800">
+                <div class="rounded-2xl border border-purple-800/30 bg-purple-900/10 p-6">
+                <h2 class="text-2xl font-bold mb-4 text-center text-white">What You'll Learn</h2>
+                <div class="grid md:grid-cols-3 gap-4 text-purple-200/70">
                     <div class="text-center">
                         <div class="text-3xl mb-2"></div>
                         <h3 class="font-semibold mb-1"><code class="code">$state</code></h3>
@@ -70,11 +70,11 @@
             <!-- Global State Counter Demo -->
             <div class="demo-card">
                 <div class="demo-header">
-                    <h2 class="text-2xl font-bold text-surface-900">
+                    <h2 class="text-2xl font-bold text-white">
                         <span class="demo-icon"></span>
                         Global State with <code class="code">$state</code>
                     </h2>
-                    <p class="text-surface-700 mt-2">
+                    <p class="text-purple-200/70 mt-2">
                         These counters share the same global state. Click any counter to see all of them update!
                     </p>
                 </div>
@@ -91,24 +91,24 @@
             <!-- Derived Values Demo -->
             <div class="demo-card">
                 <div class="demo-header">
-                    <h2 class="text-2xl font-bold text-surface-900">
+                    <h2 class="text-2xl font-bold text-white">
                         <span class="demo-icon"></span>
                         Derived Values with <code class="code">$derived</code>
                     </h2>
-                    <p class="text-surface-700 mt-2">
+                    <p class="text-purple-200/70 mt-2">
                         The total is automatically calculated whenever you add a number. No manual updates needed!
                     </p>
                 </div>
                 <div class="demo-content">
                     <div class="text-center">
                         <button 
-                            class="btn variant-filled-primary btn-lg mb-6 !text-black" 
+                            class="btn variant-filled-primary btn-lg mb-6" 
                             onclick={addNumber}
                         >
                              Add a Number
                         </button>
                         <div class="result-display">
-                            <div class="text-3xl font-bold text-surface-900">
+                            <div class="text-3xl font-bold text-violet-300">
                                 {numbers.join(' + ')} = {total}
                             </div>
                         </div>
@@ -119,11 +119,11 @@
             <!-- Mouse Tracking Demo -->
             <div class="demo-card">
                 <div class="demo-header">
-                    <h2 class="text-2xl font-bold text-surface-900">
+                    <h2 class="text-2xl font-bold text-white">
                         <span class="demo-icon"></span>
                         Real-time Mouse Tracking
                     </h2>
-                    <p class="text-surface-700 mt-2">
+                    <p class="text-purple-200/70 mt-2">
                         Move your mouse over the area below to see reactive coordinates update in real-time
                     </p>
                 </div>
@@ -145,43 +145,41 @@
             <!-- Effect Timer Demo -->
             <div class="demo-card">
                 <div class="demo-header">
-                    <h2 class="text-2xl font-bold text-surface-900">
-                        <span class="demo-icon">⏱</span>
+                    <h2 class="text-2xl font-bold text-white">
                         Side Effects with <code class="code">$effect</code>
                     </h2>
-                    <p class="text-surface-700 mt-2">
+                    <p class="text-purple-200/70 mt-2">
                         The timer runs automatically and cleans up when the interval changes
                     </p>
                 </div>
                 <div class="demo-content">
                     <div class="text-center">
                         <div class="timer-display">
-                            <div class="text-6xl mb-2">⏱</div>
-                            <div class="text-5xl font-bold text-primary-600 mb-6">
+                            <div class="text-5xl font-bold text-violet-400 mb-6">
                                 {elapsed}s
                             </div>
                         </div>
                         <div class="flex gap-3 justify-center flex-wrap">
                             <button 
-                                class="btn variant-filled-secondary !text-black" 
+                                class="btn variant-filled-secondary" 
                                 onclick={() => interval /= 2}
                             >
                                  Speed Up
                             </button>
                             <button 
-                                class="btn variant-filled-warning !text-black" 
+                                class="btn variant-filled-warning" 
                                 onclick={() => interval *= 2}
                             >
                                  Slow Down
                             </button>
                             <button 
-                                class="btn variant-ghost-surface !text-surface-900" 
+                                class="btn border border-purple-700/40 text-purple-300 hover:bg-purple-900/30" 
                                 onclick={() => elapsed = 0}
                             >
                                  Reset
                             </button>
                         </div>
-                        <p class="text-sm text-surface-700 mt-4">
+                        <p class="text-sm text-purple-400/70 mt-4">
                             Current interval: {interval}ms
                         </p>
                     </div>
@@ -191,11 +189,11 @@
 
         <!-- Key Takeaways -->
         <div class="mt-16 max-w-4xl mx-auto">
-            <div class="bg-surface-50/50 backdrop-blur rounded-3xl p-8 border border-surface-300/20 shadow-xl">
-                <h2 class="text-2xl font-bold text-center mb-6 text-surface-900">
+            <div class="rounded-3xl p-8 border border-purple-800/30 bg-white/[0.03] shadow-xl">
+                <h2 class="text-2xl font-bold text-center mb-6 text-white">
                      Key Takeaways
                 </h2>
-                <div class="space-y-4 text-surface-800">
+                <div class="space-y-4 text-purple-200/70">
                     <div class="flex items-start gap-3">
                         <span class="text-2xl"></span>
                         <div>
@@ -228,39 +226,40 @@
 
 <style>
     .demo-card {
-        background-color: rgba(248 250 252 / 0.5);
-        backdrop-filter: blur(8px);
+        background: rgba(255 255 255 / 0.03);
         border-radius: 1.5rem;
-        border: 1px solid rgba(203 213 225 / 0.2);
+        border: 1px solid rgba(109 40 217 / 0.3);
         padding: 2rem;
-        box-shadow: 0 4px 6px -1px rgba(0 0 0 / 0.1);
+        box-shadow: 0 4px 32px rgba(109 40 217 / 0.08);
     }
-    
+
     .demo-header {
         margin-bottom: 1.5rem;
         padding-bottom: 1rem;
-        border-bottom: 1px solid rgba(203 213 225 / 0.2);
+        border-bottom: 1px solid rgba(109 40 217 / 0.2);
     }
-    
+
     .demo-icon {
         font-size: 1.5rem;
         margin-right: 0.5rem;
     }
-    
+
     .demo-content {
         padding: 1rem;
+        border-radius: 1rem;
+        background: rgba(46 16 101 / 0.4);
     }
-    
+
     .result-display {
-        background: rgba(255 255 255 / 0.5);
+        background: rgba(46 16 101 / 0.4);
         border-radius: 1rem;
         padding: 2rem;
-        border: 2px solid rgba(190 18 60 / 0.2);
+        border: 1px solid rgba(139 92 246 / 0.3);
     }
-    
+
     .tracking-area {
-        background: linear-gradient(135deg, rgba(190 18 60 / 0.05) 0%, rgba(225 29 72 / 0.05) 100%);
-        border: 2px dashed rgba(190 18 60 / 0.3);
+        background: linear-gradient(135deg, rgba(109 40 217 / 0.08) 0%, rgba(192 38 211 / 0.06) 100%);
+        border: 2px dashed rgba(139 92 246 / 0.35);
         border-radius: 1rem;
         padding: 3rem;
         min-height: 300px;
@@ -270,32 +269,32 @@
         cursor: crosshair;
         transition: all 0.3s;
     }
-    
+
     .tracking-area:hover {
-        background: linear-gradient(135deg, rgba(190 18 60 / 0.1) 0%, rgba(225 29 72 / 0.1) 100%);
-        border-color: rgba(190 18 60 / 0.5);
+        background: linear-gradient(135deg, rgba(109 40 217 / 0.15) 0%, rgba(192 38 211 / 0.12) 100%);
+        border-color: rgba(139 92 246 / 0.6);
     }
-    
+
     .tracking-display {
         text-align: center;
-        color: rgb(31 41 55);
+        color: rgb(216 180 254);
     }
-    
+
     .timer-display {
-        background: rgba(255 255 255 / 0.5);
+        background: rgba(46 16 101 / 0.4);
         border-radius: 1rem;
         padding: 2rem;
         margin-bottom: 1.5rem;
-        border: 2px solid rgba(190 18 60 / 0.2);
+        border: 1px solid rgba(139 92 246 / 0.3);
     }
-    
+
     .code {
         padding: 0.25rem 0.5rem;
-        background-color: rgba(226 232 240 / 0.5);
+        background-color: rgba(46 16 101 / 0.6);
         border-radius: 0.25rem;
         font-size: 0.875rem;
         font-family: ui-monospace, SFMono-Regular, "SF Mono", Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
-        color: rgb(67 56 202);
+        color: rgb(167 139 250);
     }
 </style>
 
